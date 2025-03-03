@@ -1,57 +1,19 @@
 Welcome to the QueueQueen wiki!
 
-
-`<a id="main"></a>`
-
 # main
-
-`<a id="api"></a>`
 
 # api
 
-`<a id="api.dependencies"></a>`
-
 # api.dependencies
-
-`<a id="api.routers.webhook"></a>`
-
-# api.routers.webhook
-
-`<a id="api.routers.webhook.webhook"></a>`
-
-#### webhook
-
-```python
-@router.post("")
-async def webhook(request: Request) -> None
-```
-
-Handles incoming Telegram updates via webhook.
-
-Validates the request JSON as an aiogram Update model and feeds it
-to the aiogram Dispatcher.
-
-**Arguments**:
-
-- `request` - The FastAPI Request object containing the update data.
-
-`<a id="api.routers"></a>`
 
 # api.routers
 
-`<a id="app"></a>`
 
 # app
 
-`<a id="app.app"></a>`
-
 # app.app
 
-`<a id="app.config"></a>`
-
 # app.config
-
-`<a id="app.config.Settings"></a>`
 
 ## Settings Objects
 
@@ -71,13 +33,10 @@ the settings object is created due to the `SingletonMixin`.
 - `app_presets` _dict_ - A dictionary containing presets for the FastAPI application,
   including the title and lifespan context manager.
 
-`<a id="app.contextmanager"></a>`
-
 # app.contextmanager
 
-`<a id="app.contextmanager.startup"></a>`
 
-#### startup
+### startup
 
 ```python
 async def startup(app: FastAPI)
@@ -92,9 +51,7 @@ configuring allowed updates, and potentially initializing a cache (commented out
 
 - `app` _FastAPI_ - The FastAPI application instance.
 
-`<a id="app.contextmanager.shutdown"></a>`
-
-#### shutdown
+### shutdown
 
 ```python
 async def shutdown(app: FastAPI)
@@ -108,9 +65,7 @@ This function performs cleanup tasks such as deleting the Telegram bot webhook.
 
 - `app` _FastAPI_ - The FastAPI application instance.
 
-`<a id="app.contextmanager.lifespan"></a>`
-
-#### lifespan
+### lifespan
 
 ```python
 @asynccontextmanager
@@ -131,19 +86,11 @@ upon exiting.
 
 - `None` - Yields control to the application during its lifespan.
 
-`<a id="bot"></a>`
-
 # bot
-
-`<a id="bot.bot"></a>`
 
 # bot.bot
 
-`<a id="bot.messages.localization"></a>`
-
 # bot.messages.localization
-
-`<a id="bot.messages.localization.Localization"></a>`
 
 ## Localization Objects
 
@@ -159,9 +106,7 @@ Handles localization and caching for translated strings.
 - `TTL` _int_ - default Time-to-live for cached translations from settings
   Defaults to `TTL_SECONDS` from settings
 
-`<a id="bot.messages.localization.Localization.__init__"></a>`
-
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
 def __init__(default_lang: str = "en", ttl: int = TTL) -> None
@@ -176,9 +121,7 @@ Initializes the Localization instance.
 - `ttl` _int, optional_ - Time-to-live for cached translations.
   Defaults to `TTL` attribute.
 
-`<a id="bot.messages.localization.Localization.__repr__"></a>`
-
-#### \_\_repr\_\_
+### \_\_repr\_\_
 
 ```python
 def __repr__() -> str
@@ -190,9 +133,7 @@ Returns a string representation of the Localization instance.
 
 - `str` - A formatted string containing the class name, default language, and TTL.
 
-`<a id="bot.messages.localization.Localization.get"></a>`
-
-#### get
+### get
 
 ```python
 async def get(key: str,
@@ -216,11 +157,7 @@ Retrieves a localized string asynchronously. Uses caching to improve performance
 
 - `str` - The translated string.
 
-`<a id="bot.messages.messages"></a>`
-
 # bot.messages.messages
-
-`<a id="bot.messages.messages.MessageTextBuilder"></a>`
 
 ## MessageTextBuilder Objects
 
@@ -231,9 +168,7 @@ class MessageTextBuilder()
 A class responsible for constructing localized message texts with
 appropriate markup formatting.
 
-`<a id="bot.messages.messages.MessageTextBuilder.__init__"></a>`
-
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
 def __init__(lang: str | None = None, markup: str = DEFAULT_MARKUP) -> None
@@ -248,9 +183,7 @@ Initializes a MessageTextBuilder instance.
 - `markup` _str, optional_ - The markup format for messages.
   Defaults to `DEFAULT_MARKUP`.
 
-`<a id="bot.messages.messages.MessageTextBuilder.get_phrase"></a>`
-
-#### get\_phrase
+### get\_phrase
 
 ```python
 async def get_phrase(key: str, **kwargs) -> str
@@ -267,9 +200,7 @@ Retrieves a localized phrase asynchronously.
 
 - `str` - The localized and formatted phrase.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_not_admin"></a>`
-
-#### on\_not\_admin
+### on\_not\_admin
 
 ```python
 async def on_not_admin(username: str) -> str
@@ -285,9 +216,7 @@ Returns a message notifying that the user is not an admin.
 
 - `str` - The localized message.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_your_turn_ntf"></a>`
-
-#### on\_your\_turn\_ntf
+### on\_your\_turn\_ntf
 
 ```python
 async def on_your_turn_ntf() -> str
@@ -299,9 +228,7 @@ Returns a notification message when it's the user's turn.
 
 - `str` - The localized message.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_queue_list"></a>`
-
-#### on\_queue\_list
+### on\_queue\_list
 
 ```python
 async def on_queue_list(queue_list: SQueueList) -> str
@@ -317,9 +244,7 @@ Constructs a message listing the queue's participants.
 
 - `str` - The formatted queue list message.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_add_user"></a>`
-
-#### on\_add\_user
+### on\_add\_user
 
 ```python
 async def on_add_user(response: SAddUserResponse) -> str
@@ -336,9 +261,7 @@ Constructs a message for adding a user to the queue.
 
 - `str` - The localized message.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_remove_user"></a>`
-
-#### on\_remove\_user
+### on\_remove\_user
 
 ```python
 async def on_remove_user(response: SRemoveUserResponse) -> str
@@ -355,9 +278,7 @@ Constructs a message for removing a user from the queue.
 
 - `str` - The localized message.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_user_queue_crud"></a>`
-
-#### on\_user\_queue\_crud
+### on\_user\_queue\_crud
 
 ```python
 async def on_user_queue_crud(response: SUserQueueCrudResponse) -> str
@@ -374,9 +295,7 @@ Constructs a message based on a CRUD operation performed on the queue.
 
 - `str` - The localized message.
 
-`<a id="bot.messages.messages.MessageTextBuilder.on_clear_queue"></a>`
-
-#### on\_clear\_queue
+### on\_clear\_queue
 
 ```python
 async def on_clear_queue(queue_id: int | UUID | str | None) -> str
@@ -392,13 +311,9 @@ Constructs a message indicating a queue has been cleared.
 
 - `str` - The localized message.
 
-`<a id="bot.routers.commands"></a>`
-
 # bot.routers.commands
 
-`<a id="bot.routers.commands.start"></a>`
-
-#### start
+### start
 
 ```python
 @router.message(CommandStart())
@@ -414,9 +329,7 @@ based on the user's permissions.
 
 - `message` _Message_ - The incoming Message object.
 
-`<a id="bot.routers.commands.join"></a>`
-
-#### join
+### join
 
 ```python
 @router.message(Command("join"))
@@ -431,9 +344,7 @@ Adds the user to the queue and sends a response with the result.
 
 - `message` _Message_ - The incoming Message object.
 
-`<a id="bot.routers.commands.quit"></a>`
-
-#### quit
+### quit
 
 ```python
 @router.message(Command("quit"))
@@ -449,9 +360,7 @@ Removes the user from the queue, notifies the next user in line, and sends a res
 - `message` _Message_ - The incoming Message object.
 - `bot` _Bot_ - The Bot instance.
 
-`<a id="bot.routers.commands.check"></a>`
-
-#### check
+### check
 
 ```python
 @router.message(Command("check"))
@@ -466,9 +375,7 @@ Retrieves and sends the current queue list.
 
 - `message` _Message_ - The incoming Message object.
 
-`<a id="bot.routers.commands.clear"></a>`
-
-#### clear
+### clear
 
 ```python
 @router.message(Command("clear"))
@@ -483,19 +390,11 @@ Checks if the user is an admin and clears the queue if they are.
 
 - `message` _Message_ - The incoming Message object.
 
-`<a id="bot.routers"></a>`
-
 # bot.routers
-
-`<a id="database"></a>`
 
 # database
 
-`<a id="database.sqlalchemy.base"></a>`
-
 # database.sqlalchemy.base
-
-`<a id="database.sqlalchemy.base.IdMixin"></a>`
 
 ## IdMixin Objects
 
@@ -505,9 +404,7 @@ class IdMixin()
 
 Mixin class that provides a UUID primary key for database models.
 
-`<a id="database.sqlalchemy.base.IdMixin.id"></a>`
-
-#### id
+### id
 
 ```python
 @declared_attr
@@ -520,8 +417,6 @@ Defines the primary key field as a UUID.
 
 - `Mapped[UUID]` - A mapped column with a UUID primary key.
 
-`<a id="database.sqlalchemy.base.Base"></a>`
-
 ## Base Objects
 
 ```python
@@ -533,8 +428,6 @@ Abstract base class for SQLAlchemy models, including default type mappings.
 **Attributes**:
 
 - `type_annotation_map` _dict_ - Maps Python types to SQLAlchemy types.
-
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository"></a>`
 
 ## SQLAlchemyRepository Objects
 
@@ -549,9 +442,7 @@ Asynchronous repository for performing database operations using SQLAlchemy.
 - `model` _type[Base]_ - The SQLAlchemy model class.
 - `logger` _Logger_ - Logger instance for logging SQL operations.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.__new__"></a>`
-
-#### \_\_new\_\_
+### \_\_new\_\_
 
 ```python
 def __new__(cls, *args: Any, **kwargs: Any) -> "SQLAlchemyRepository"
@@ -563,9 +454,7 @@ Creates a new repository instance and initializes the logger.
 
 - `SQLAlchemyRepository` - A new repository instance.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.__init__"></a>`
-
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
 def __init__(session: AsyncSession) -> None
@@ -577,9 +466,7 @@ Initializes the repository with an async SQLAlchemy session.
 
 - `session` _AsyncSession_ - The SQLAlchemy async session instance.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.execute"></a>`
-
-#### execute
+### execute
 
 ```python
 async def execute(stmt: Any, flush: bool = False) -> Result
@@ -597,9 +484,7 @@ Executes a given SQLAlchemy statement asynchronously.
 
 - `Result` - The execution result.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.flush"></a>`
-
-#### flush
+### flush
 
 ```python
 async def flush() -> None
@@ -607,9 +492,7 @@ async def flush() -> None
 
 Flushes the current session, synchronizing it with the database.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.get"></a>`
-
-#### get
+### get
 
 ```python
 async def get(id: UUID) -> model | None
@@ -625,9 +508,7 @@ Retrieves a model instance by its primary key.
 
   model | None: The instance if found, otherwise None.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.get_with_options"></a>`
-
-#### get\_with\_options
+### get\_with\_options
 
 ```python
 async def get_with_options(id: UUID, options: tuple) -> model | None
@@ -645,9 +526,7 @@ options.
 
   model | None: The instance if found, otherwise None.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.merge"></a>`
-
-#### merge
+### merge
 
 ```python
 async def merge(data_orm: model, flush: bool = False) -> None
@@ -661,9 +540,7 @@ Merges an instance into the session.
 - `flush` _bool, optional_ - Whether to flush the session after merging.
   Defaults to False.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.add_one"></a>`
-
-#### add\_one
+### add\_one
 
 ```python
 async def add_one(data: dict[str, Any]) -> UUID
@@ -679,9 +556,7 @@ Inserts a new instance into the database and returns its primary key.
 
 - `UUID` - The primary key of the created instance.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.add_n_return"></a>`
-
-#### add\_n\_return
+### add\_n\_return
 
 ```python
 async def add_n_return(data: dict[str, Any], options: tuple = ()) -> model
@@ -698,9 +573,7 @@ Inserts a new instance and returns the full model instance.
 
 - `model` - The created instance.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.update"></a>`
-
-#### update
+### update
 
 ```python
 async def update(data: dict[str, Any], id: UUID) -> Result
@@ -717,9 +590,7 @@ Updates an existing instance in the database.
 
 - `Result` - The execution result.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.find_by_id"></a>`
-
-#### find\_by\_id
+### find\_by\_id
 
 ```python
 async def find_by_id(id: UUID) -> model | None
@@ -735,9 +606,7 @@ Finds an instance by its primary key.
 
   model | None: The instance if found, otherwise None.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.find_all"></a>`
-
-#### find\_all
+### find\_all
 
 ```python
 async def find_all(**filters: Any) -> list[model]
@@ -753,9 +622,7 @@ Finds all instances that match the given filters.
 
 - `list[model]` - A list of matching instances.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.check_existence"></a>`
-
-#### check\_existence
+### check\_existence
 
 ```python
 async def check_existence(id: UUID) -> bool
@@ -771,9 +638,7 @@ Checks if an instance with the given primary key exists.
 
 - `bool` - True if the instance exists, otherwise False.
 
-`<a id="database.sqlalchemy.base.SQLAlchemyRepository.delete"></a>`
-
-#### delete
+### delete
 
 ```python
 async def delete(id: UUID) -> None
@@ -785,27 +650,15 @@ Deletes an instance from the database.
 
 - `id` _UUID_ - The primary key of the instance to delete.
 
-`<a id="database.sqlalchemy.pgsql"></a>`
-
 # database.sqlalchemy.pgsql
-
-`<a id="database.sqlalchemy.sqlite"></a>`
 
 # database.sqlalchemy.sqlite
 
-`<a id="database.sqlalchemy"></a>`
-
 # database.sqlalchemy
-
-`<a id="loggers"></a>`
 
 # loggers
 
-`<a id="loggers.config"></a>`
-
 # loggers.config
-
-`<a id="loggers.config.ColorizedFormatter"></a>`
 
 ## ColorizedFormatter Objects
 
@@ -815,17 +668,13 @@ class ColorizedFormatter(logging.Formatter)
 
 Formatter for colorized log messages
 
-`<a id="loggers.config.ColorizedFormatter.format"></a>`
-
-#### format
+### format
 
 ```python
 def format(record: logging.LogRecord) -> str
 ```
 
 Formats the log record with color based on the log level
-
-`<a id="loggers.config.JSONFormatter"></a>`
 
 ## JSONFormatter Objects
 
@@ -835,9 +684,7 @@ class JSONFormatter(logging.Formatter)
 
 Formatter for JSONL logs
 
-`<a id="loggers.config.JSONFormatter.format"></a>`
-
-#### format
+### format
 
 ```python
 def format(record: logging.LogRecord) -> str
@@ -845,9 +692,7 @@ def format(record: logging.LogRecord) -> str
 
 Formats the log record as a JSON string.
 
-`<a id="loggers.config.setup"></a>`
-
-#### setup
+### setup
 
 ```python
 def setup()
@@ -855,15 +700,9 @@ def setup()
 
 Loads the logging configuration and creates necessary directories
 
-`<a id="loggers.formats"></a>`
-
 # loggers.formats
 
-`<a id="loggers.handlers"></a>`
-
 # loggers.handlers
-
-`<a id="loggers.handlers.GzipTimedRotatingFileHandler"></a>`
 
 ## GzipTimedRotatingFileHandler Objects
 
@@ -873,9 +712,7 @@ class GzipTimedRotatingFileHandler(TimedRotatingFileHandler)
 
 Timed rotating file handler with automatic gzip compression.
 
-`<a id="loggers.handlers.GzipTimedRotatingFileHandler.doRollover"></a>`
-
-#### doRollover
+### doRollover
 
 ```python
 def doRollover()
@@ -883,15 +720,9 @@ def doRollover()
 
 Compresses the rotated log file using gzip.
 
-`<a id="models"></a>`
-
 # models
 
-`<a id="models.positions"></a>`
-
 # models.positions
-
-`<a id="models.positions.PositionORM"></a>`
 
 ## PositionORM Objects
 
@@ -909,11 +740,7 @@ SQLAlchemy model representing a position in a queue.
 - `queue` _QueueORM_ - The queue associated with the position.
 - `position` _int | None_ - The position number in the queue, can be None.
 
-`<a id="models.queues"></a>`
-
 # models.queues
-
-`<a id="models.queues.QueueORM"></a>`
 
 ## QueueORM Objects
 
@@ -928,11 +755,7 @@ SQLAlchemy model representing a queue.
 - `chat_id` _int | None_ - The chat ID associated with the queue, can be None.
 - `positions` _list[PositionORM]_ - A list of positions in the queue.
 
-`<a id="models.users"></a>`
-
 # models.users
-
-`<a id="models.users.UserORM"></a>`
 
 ## UserORM Objects
 
@@ -952,15 +775,9 @@ SQLAlchemy model representing a user.
 - `is_bot` _bool_ - Indicates if the user is a bot.
 - `positions` _list[PositionORM]_ - A list of positions associated with the user.
 
-`<a id="repositories"></a>`
-
 # repositories
 
-`<a id="repositories.queues"></a>`
-
 # repositories.queues
-
-`<a id="repositories.queues.QueueRepo"></a>`
 
 ## QueueRepo Objects
 
@@ -970,9 +787,7 @@ class QueueRepo(BaseRepo)
 
 Repository class for handling queue-related database operations.
 
-`<a id="repositories.queues.QueueRepo.get_by_chat_id"></a>`
-
-#### get\_by\_chat\_id
+### get\_by\_chat\_id
 
 ```python
 async def get_by_chat_id(chat_id: int) -> model | None
@@ -988,9 +803,7 @@ Retrieves a queue by its chat ID.
 
   The queue instance if found, otherwise None.
 
-`<a id="repositories.queues.QueueRepo.get_with_positions"></a>`
-
-#### get\_with\_positions
+### get\_with\_positions
 
 ```python
 async def get_with_positions(id: UUID) -> model | None
@@ -1006,9 +819,7 @@ Retrieves a queue with its positions preloaded.
 
   The queue instance with positions if found, otherwise None.
 
-`<a id="repositories.queues.QueueRepo.get_position"></a>`
-
-#### get\_position
+### get\_position
 
 ```python
 async def get_position(queue_id: UUID, user_id: UUID) -> PositionORM | None
@@ -1025,9 +836,7 @@ Retrieves a position in a queue for a specific user.
 
   The position instance if found, otherwise None.
 
-`<a id="repositories.queues.QueueRepo.add_position"></a>`
-
-#### add\_position
+### add\_position
 
 ```python
 async def add_position(queue: model, user_id: UUID) -> int
@@ -1045,9 +854,7 @@ Adds a user to the queue if they are not already in it.
   The position of the user in the queue, or -1 if they are
   already in it.
 
-`<a id="repositories.queues.QueueRepo.remove_position"></a>`
-
-#### remove\_position
+### remove\_position
 
 ```python
 async def remove_position(queue: model,
@@ -1069,9 +876,7 @@ Removes a user's position from the queue.
 - The Telegram ID of the next user in line if applicable,
   otherwise None.
 
-`<a id="repositories.queues.QueueRepo.clear"></a>`
-
-#### clear
+### clear
 
 ```python
 async def clear(queue_id: UUID) -> None
@@ -1083,11 +888,7 @@ Clears all positions from a queue.
 
 - `queue_id` - The UUID of the queue to be cleared.
 
-`<a id="repositories.users"></a>`
-
 # repositories.users
-
-`<a id="repositories.users.UserRepo"></a>`
 
 ## UserRepo Objects
 
@@ -1097,9 +898,7 @@ class UserRepo(BaseRepo)
 
 Repository for managing UserORM entities.
 
-`<a id="repositories.users.UserRepo.check_username"></a>`
-
-#### check\_username
+### check\_username
 
 ```python
 async def check_username(value: str) -> bool
@@ -1115,9 +914,7 @@ Checks if a username exists in the database.
 
   True if the username exists, False otherwise.
 
-`<a id="repositories.users.UserRepo.get_by_tgid"></a>`
-
-#### get\_by\_tgid
+### get\_by\_tgid
 
 ```python
 async def get_by_tgid(tgid: int) -> model
@@ -1133,9 +930,7 @@ Retrieves a user by their Telegram ID.
 
   The UserORM object, or None if not found.
 
-`<a id="repositories.users.UserRepo.get_with_positions"></a>`
-
-#### get\_with\_positions
+### get\_with\_positions
 
 ```python
 async def get_with_positions(id: UUID) -> model | None
@@ -1151,15 +946,9 @@ Retrieves a user with their associated positions.
 
   The UserORM object with positions, or None if not found.
 
-`<a id="schemas"></a>`
-
 # schemas
 
-`<a id="schemas.queues"></a>`
-
 # schemas.queues
-
-`<a id="schemas.queues.SQueueList"></a>`
 
 ## SQueueList Objects
 
@@ -1177,8 +966,6 @@ Schema for representing a queue list.
   or None if not available.
 - `is_new` _bool_ - Indicates if the queue is newly created.
 
-`<a id="schemas.queues.SUserQueueCrudResponse"></a>`
-
 ## SUserQueueCrudResponse Objects
 
 ```python
@@ -1193,8 +980,6 @@ Schema for representing a user queue CRUD response.
   or None if not available.
 - `user` _SUser | None_ - The user involved in the operation,
   or None if not available.
-
-`<a id="schemas.queues.SAddUserResponse"></a>`
 
 ## SAddUserResponse Objects
 
@@ -1212,8 +997,6 @@ to a queue.
 - `user` _SUser | None_ - The user involved in the operation,
   or None if not available.
 - `position` _int_ - The position of the user in the queue.
-
-`<a id="schemas.queues.SRemoveUserResponse"></a>`
 
 ## SRemoveUserResponse Objects
 
@@ -1235,11 +1018,7 @@ from a queue.
 - `notificate_target` _int | None_ - Telegram ID of the user
   to notify, or None if no notification is needed.
 
-`<a id="schemas.users"></a>`
-
 # schemas.users
-
-`<a id="schemas.users.SUser"></a>`
 
 ## SUser Objects
 
@@ -1260,15 +1039,9 @@ Schema for representing user information.
 - `username` _str | None_ - The username of the user, if available.
 - `language_code` _str | None_ - The language code of the user, if available.
 
-`<a id="services"></a>`
-
 # services
 
-`<a id="services.queues"></a>`
-
 # services.queues
-
-`<a id="services.queues.QueueService"></a>`
 
 ## QueueService Objects
 
@@ -1281,9 +1054,7 @@ Service class for managing queue-related operations.
 Provides methods for retrieving queue lists, adding users to queues,
 removing users from queues, and clearing queues.
 
-`<a id="services.queues.QueueService.get_queue_list"></a>`
-
-#### get\_queue\_list
+### get\_queue\_list
 
 ```python
 async def get_queue_list(chat_id: int, from_admin: bool = False) -> SQueueList
@@ -1300,9 +1071,7 @@ Retrieves the queue list for a given chat.
 
 - `SQueueList` - The queue list.
 
-`<a id="services.queues.QueueService.add_user"></a>`
-
-#### add\_user
+### add\_user
 
 ```python
 async def add_user(user: SUser, chat_id: int) -> SAddUserResponse
@@ -1320,9 +1089,7 @@ Adds a user to the queue.
 - `SAddUserResponse` - The response indicating the result of the
   operation.
 
-`<a id="services.queues.QueueService.remove_user"></a>`
-
-#### remove\_user
+### remove\_user
 
 ```python
 async def remove_user(user: SUser, chat_id: int) -> SRemoveUserResponse
@@ -1340,9 +1107,7 @@ Removes a user from the queue.
 - `SRemoveUserResponse` - The response indicating the result of the
   operation.
 
-`<a id="services.queues.QueueService.clear_queue"></a>`
-
-#### clear\_queue
+### clear\_queue
 
 ```python
 async def clear_queue(chat_id: int) -> UUID | None
@@ -1359,11 +1124,7 @@ Clears the queue for a given chat.
 - `Optional[UUID]` - The ID of the cleared queue, or None if the queue
   does not exist.
 
-`<a id="services.users"></a>`
-
 # services.users
-
-`<a id="services.users.UserService"></a>`
 
 ## UserService Objects
 
@@ -1375,9 +1136,7 @@ Service class for managing user-related operations.
 
 Provides methods for checking usernames and updating user information.
 
-`<a id="services.users.UserService.check_username"></a>`
-
-#### check\_username
+### check\_username
 
 ```python
 async def check_username(value: str) -> bool
@@ -1393,9 +1152,7 @@ Checks if a username exists.
 
 - `bool` - True if the username exists, False otherwise.
 
-`<a id="services.users.UserService.update_user"></a>`
-
-#### update\_user
+### update\_user
 
 ```python
 async def update_user(user: User) -> SUser
@@ -1411,15 +1168,9 @@ Updates or creates a user based on the provided aiogram User object.
 
 - `SUser` - The updated or created user as an SUser schema.
 
-`<a id="utils"></a>`
-
 # utils
 
-`<a id="utils.abstract.http_client"></a>`
-
 # utils.abstract.http\_client
-
-`<a id="utils.abstract.http_client.HTTPClient"></a>`
 
 ## HTTPClient Objects
 
@@ -1436,9 +1187,7 @@ Encapsulates an aiohttp ClientSession and a base URL for convenient request buil
 - `base_url` _HttpUrl_ - The base URL for the client.
 - `session` _ClientSession_ - The aiohttp ClientSession instance.
 
-`<a id="utils.abstract.http_client.HTTPClient.__init__"></a>`
-
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
 def __init__(base_url: HttpUrl, session: ClientSession) -> None
@@ -1451,11 +1200,7 @@ Initializes the HTTPClient with a base URL and ClientSession.
 - `base_url` _HttpUrl_ - The base URL for the client.
 - `session` _ClientSession_ - The aiohttp ClientSession instance.
 
-`<a id="utils.abstract.repository"></a>`
-
 # utils.abstract.repository
-
-`<a id="utils.abstract.repository.AbstractRepository"></a>`
 
 ## AbstractRepository Objects
 
@@ -1467,9 +1212,7 @@ Abstract base class for repository implementations.
 
 Defines the interface for common data access operations.
 
-`<a id="utils.abstract.repository.AbstractRepository.add_one"></a>`
-
-#### add\_one
+### add\_one
 
 ```python
 @abstractmethod
@@ -1491,9 +1234,7 @@ Adds a single entity to the repository.
 
   The added entity.
 
-`<a id="utils.abstract.repository.AbstractRepository.add_n_return"></a>`
-
-#### add\_n\_return
+### add\_n\_return
 
 ```python
 @abstractmethod
@@ -1515,9 +1256,7 @@ Adds multiple entities to the repository and returns the result.
 
   The result of the add operation.
 
-`<a id="utils.abstract.repository.AbstractRepository.find_by_id"></a>`
-
-#### find\_by\_id
+### find\_by\_id
 
 ```python
 @abstractmethod
@@ -1538,9 +1277,7 @@ Finds an entity by its ID.
 
   The found entity, or None if not found.
 
-`<a id="utils.abstract.repository.AbstractRepository.check_existence"></a>`
-
-#### check\_existence
+### check\_existence
 
 ```python
 @abstractmethod
@@ -1562,9 +1299,7 @@ Checks if an entity exists based on given criteria.
 
   True if the entity exists, False otherwise.
 
-`<a id="utils.abstract.repository.AbstractRepository.merge"></a>`
-
-#### merge
+### merge
 
 ```python
 @abstractmethod
@@ -1586,11 +1321,7 @@ Merges an entity with existing data.
 
   The merged entity.
 
-`<a id="utils.abstract.service"></a>`
-
 # utils.abstract.service
-
-`<a id="utils.abstract.service.BaseService"></a>`
 
 ## BaseService Objects
 
@@ -1606,9 +1337,7 @@ Provides a common interface for services that require a Unit of Work.
 
 - `uow` _ABCUnitOfWork_ - The Unit of Work instance used by the service.
 
-`<a id="utils.abstract.service.BaseService.__init__"></a>`
-
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
 def __init__(uow: ABCUnitOfWork) -> None
@@ -1620,11 +1349,7 @@ Initializes the BaseService with a Unit of Work.
 
 - `uow` _ABCUnitOfWork_ - The Unit of Work instance.
 
-`<a id="utils.abstract.unit_of_work"></a>`
-
 # utils.abstract.unit\_of\_work
-
-`<a id="utils.abstract.unit_of_work.ABCUnitOfWork"></a>`
 
 ## ABCUnitOfWork Objects
 
@@ -1641,9 +1366,7 @@ Defines the interface for managing repositories and transactions.
 - `users` _Type[UserRepo]_ - The repository class for user-related operations.
 - `queues` _Type[QueueRepo]_ - The repository class for queue-related operations.
 
-`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.__init__"></a>`
-
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
 @abstractmethod
@@ -1656,9 +1379,7 @@ Initializes the Unit of Work.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.__aenter__"></a>`
-
-#### \_\_aenter\_\_
+### \_\_aenter\_\_
 
 ```python
 @abstractmethod
@@ -1671,9 +1392,7 @@ Enters the asynchronous context.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.__aexit__"></a>`
-
-#### \_\_aexit\_\_
+### \_\_aexit\_\_
 
 ```python
 @abstractmethod
@@ -1690,9 +1409,7 @@ Exits the asynchronous context.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.commit"></a>`
-
-#### commit
+### commit
 
 ```python
 @abstractmethod
@@ -1705,9 +1422,7 @@ Commits the transaction.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.rollback"></a>`
-
-#### rollback
+### rollback
 
 ```python
 @abstractmethod
@@ -1720,13 +1435,9 @@ Rolls back the transaction.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-`<a id="utils.imports"></a>`
-
 # utils.imports
 
-`<a id="utils.imports.load_common"></a>`
-
-#### load\_common
+### load\_common
 
 ```python
 def load_common(package_name: str, attr_name: str,
@@ -1746,11 +1457,7 @@ with a specified attribute name.
 
   List of found objects matching the expected type.
 
-`<a id="utils.mixins.singleton"></a>`
-
 # utils.mixins.singleton
-
-`<a id="utils.mixins.singleton.SingletonMixin"></a>`
 
 ## SingletonMixin Objects
 
@@ -1762,9 +1469,7 @@ Mixin class that implements the Singleton pattern.
 
 Ensures that only one instance of the class is created.
 
-`<a id="utils.mixins.singleton.SingletonMixin.__new__"></a>`
-
-#### \_\_new\_\_
+### \_\_new\_\_
 
 ```python
 def __new__(cls)
@@ -1779,11 +1484,7 @@ it returns the existing instance.
 
   The singleton instance of the class.
 
-`<a id="utils.mixins.sqlalchemy"></a>`
-
 # utils.mixins.sqlalchemy
-
-`<a id="utils.mixins.sqlalchemy.TimestampMixin"></a>`
 
 ## TimestampMixin Objects
 
@@ -1795,9 +1496,7 @@ Mixin class that adds timestamp columns to SQLAlchemy models.
 
 Provides `created_at` and `edited_at` columns for tracking record creation and modification times.
 
-`<a id="utils.mixins.sqlalchemy.TimestampMixin.created_at"></a>`
-
-#### created\_at
+### created\_at
 
 ```python
 @declared_attr
@@ -1810,9 +1509,7 @@ Column representing the creation timestamp.
 
 - `Mapped[datetime]` - A SQLAlchemy mapped column representing the creation timestamp.
 
-`<a id="utils.mixins.sqlalchemy.TimestampMixin.edited_at"></a>`
-
-#### edited\_at
+### edited\_at
 
 ```python
 @declared_attr
@@ -1826,11 +1523,7 @@ Column representing the last modification timestamp.
   Mapped[datetime | None]: A SQLAlchemy mapped column representing the modification timestamp,
   or None if the record has not been modified.
 
-`<a id="utils.settings"></a>`
-
 # utils.settings
-
-`<a id="utils.settings.Settings"></a>`
 
 ## Settings Objects
 
@@ -1842,46 +1535,32 @@ Application settings class.
 
 Loads settings from environment variables and .env file.
 
-`<a id="utils.settings.Settings.APP_NAME"></a>`
-
-#### APP\_NAME
+### APP\_NAME
 
 Name of the FastAPI application that will be displayed in places such as Swagger.
 
-`<a id="utils.settings.Settings.DB_DBMS"></a>`
-
-#### DB\_DBMS
+### DB\_DBMS
 
 Type of database management system used (e.g., sqlite, postgres).
 
-`<a id="utils.settings.Settings.DB_NAME"></a>`
-
-#### DB\_NAME
+### DB\_NAME
 
 Name of database used.
 
-`<a id="utils.settings.Settings.TTL_SECONDS"></a>`
-
-#### TTL\_SECONDS
+### TTL\_SECONDS
 
 TTL cache storage time in seconds.
 
-`<a id="utils.settings.Settings.BOT_TG_TOKEN"></a>`
-
-#### BOT\_TG\_TOKEN
+### BOT\_TG\_TOKEN
 
 Token of the Telegram bot, which is issued by BotFather.
 For more information, visit https://core.telegram.org/bots.
 
-`<a id="utils.settings.Settings.BOT_TG_WEBHOOK"></a>`
-
-#### BOT\_TG\_WEBHOOK
+### BOT\_TG\_WEBHOOK
 
 The HTTPS address of your application (WITHOUT THE REQUEST PATH) that Telegram for webhook will use.
 
-`<a id="utils.settings.getSettings"></a>`
-
-#### getSettings
+### getSettings
 
 ```python
 @lru_cache
