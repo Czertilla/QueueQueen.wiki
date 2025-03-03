@@ -5,6 +5,10 @@ Welcome to the QueueQueen wiki!
 
 # main
 
+`<a id="main.app"></a>`
+
+## app
+
 `<a id="api"></a>`
 
 # api
@@ -13,9 +17,81 @@ Welcome to the QueueQueen wiki!
 
 # api.dependencies
 
+`<a id="api.dependencies.Annotated"></a>`
+
+## Annotated
+
+`<a id="api.dependencies.UUID"></a>`
+
+## UUID
+
+`<a id="api.dependencies.Cookie"></a>`
+
+## Cookie
+
+`<a id="api.dependencies.Depends"></a>`
+
+## Depends
+
+`<a id="api.dependencies.AllUOW"></a>`
+
+## AllUOW
+
+`<a id="api.dependencies.UserUOW"></a>`
+
+## UserUOW
+
+`<a id="api.dependencies.ABCUnitOfWork"></a>`
+
+## ABCUnitOfWork
+
+`<a id="api.dependencies.RoleUUID"></a>`
+
+#### RoleUUID
+
+`<a id="api.dependencies.UsersUOWDep"></a>`
+
+#### UsersUOWDep
+
+`<a id="api.dependencies.ALLUOWDep"></a>`
+
+#### ALLUOWDep
+
 `<a id="api.routers.webhook"></a>`
 
 # api.routers.webhook
+
+`<a id="api.routers.webhook.Update"></a>`
+
+## Update
+
+`<a id="api.routers.webhook.APIRouter"></a>`
+
+## APIRouter
+
+`<a id="api.routers.webhook.Request"></a>`
+
+## Request
+
+`<a id="api.routers.webhook.bot"></a>`
+
+## bot
+
+`<a id="api.routers.webhook.dp"></a>`
+
+## dp
+
+`<a id="api.routers.webhook.Settings"></a>`
+
+## Settings
+
+`<a id="api.routers.webhook.settings"></a>`
+
+#### settings
+
+`<a id="api.routers.webhook.router"></a>`
+
+#### router
 
 `<a id="api.routers.webhook.webhook"></a>`
 
@@ -39,17 +115,81 @@ to the aiogram Dispatcher.
 
 # api.routers
 
+`<a id="api.routers.FastAPI"></a>`
+
+## FastAPI
+
+`<a id="api.routers.APIRouter"></a>`
+
+## APIRouter
+
+`<a id="api.routers.load_common"></a>`
+
+## load\_common
+
+`<a id="api.routers.routers"></a>`
+
+#### routers
+
+`<a id="api.routers.include_routers"></a>`
+
+#### include\_routers
+
+```python
+def include_routers(app: FastAPI) -> None
+```
+
 `<a id="app"></a>`
 
 # app
+
+`<a id="app.Settings"></a>`
+
+## Settings
+
+`<a id="app.app"></a>`
+
+## app
 
 `<a id="app.app"></a>`
 
 # app.app
 
+`<a id="app.app.FastAPI"></a>`
+
+## FastAPI
+
+`<a id="app.app.Settings"></a>`
+
+## Settings
+
+`<a id="app.app.include_routers"></a>`
+
+## include\_routers
+
+`<a id="app.app.app"></a>`
+
+#### app
+
 `<a id="app.config"></a>`
 
 # app.config
+
+`<a id="app.config.Settings"></a>`
+
+## Settings
+
+`<a id="app.config.SingletonMixin"></a>`
+
+## SingletonMixin
+
+`<a id="app.config.lifespan"></a>`
+
+## lifespan
+
+`<a id="app.config.getSettings"></a>`
+
+## getSettings
 
 `<a id="app.config.Settings"></a>`
 
@@ -71,9 +211,49 @@ the settings object is created due to the `SingletonMixin`.
 - `app_presets` _dict_ - A dictionary containing presets for the FastAPI application,
   including the title and lifespan context manager.
 
+`<a id="app.config.Settings.app_name"></a>`
+
+#### app\_name
+
+`<a id="app.config.Settings.app_presets"></a>`
+
+#### app\_presets
+
 `<a id="app.contextmanager"></a>`
 
 # app.contextmanager
+
+`<a id="app.contextmanager.asynccontextmanager"></a>`
+
+## asynccontextmanager
+
+`<a id="app.contextmanager.AsyncIterator"></a>`
+
+## AsyncIterator
+
+`<a id="app.contextmanager.FastAPI"></a>`
+
+## FastAPI
+
+`<a id="app.contextmanager.sys"></a>`
+
+## sys
+
+`<a id="app.contextmanager.Settings"></a>`
+
+## Settings
+
+`<a id="app.contextmanager.bot"></a>`
+
+## bot
+
+`<a id="app.contextmanager.dp"></a>`
+
+## dp
+
+`<a id="app.contextmanager.settings"></a>`
+
+#### settings
 
 `<a id="app.contextmanager.startup"></a>`
 
@@ -137,11 +317,91 @@ upon exiting.
 
 `<a id="bot.bot"></a>`
 
+## bot
+
+`<a id="bot.dp"></a>`
+
+## dp
+
+`<a id="bot.all"></a>`
+
+#### all
+
+`<a id="bot.bot"></a>`
+
 # bot.bot
+
+`<a id="bot.bot.Bot"></a>`
+
+## Bot
+
+`<a id="bot.bot.Dispatcher"></a>`
+
+## Dispatcher
+
+`<a id="bot.bot.MemoryStorage"></a>`
+
+## MemoryStorage
+
+`<a id="bot.bot.DefaultBotProperties"></a>`
+
+## DefaultBotProperties
+
+`<a id="bot.bot.getSettings"></a>`
+
+## getSettings
+
+`<a id="bot.bot.register_routers"></a>`
+
+## register\_routers
+
+`<a id="bot.bot.settings"></a>`
+
+#### settings
+
+`<a id="bot.bot.bot"></a>`
+
+#### bot
+
+`<a id="bot.bot.dp"></a>`
+
+#### dp
 
 `<a id="bot.messages.localization"></a>`
 
 # bot.messages.localization
+
+`<a id="bot.messages.localization.logging"></a>`
+
+## logging
+
+`<a id="bot.messages.localization.i18n"></a>`
+
+## i18n
+
+`<a id="bot.messages.localization.aiocache"></a>`
+
+## aiocache
+
+`<a id="bot.messages.localization.Path"></a>`
+
+## Path
+
+`<a id="bot.messages.localization.Any"></a>`
+
+## Any
+
+`<a id="bot.messages.localization.Optional"></a>`
+
+## Optional
+
+`<a id="bot.messages.localization.getSettings"></a>`
+
+## getSettings
+
+`<a id="bot.messages.localization.logger"></a>`
+
+#### logger
 
 `<a id="bot.messages.localization.Localization"></a>`
 
@@ -158,6 +418,14 @@ Handles localization and caching for translated strings.
 - `cache` _aiocache.Cache_ - cache instanse
 - `TTL` _int_ - default Time-to-live for cached translations from settings
   Defaults to `TTL_SECONDS` from settings
+
+`<a id="bot.messages.localization.Localization.cache"></a>`
+
+#### cache
+
+`<a id="bot.messages.localization.Localization.TTL"></a>`
+
+#### TTL
 
 `<a id="bot.messages.localization.Localization.__init__"></a>`
 
@@ -216,9 +484,53 @@ Retrieves a localized string asynchronously. Uses caching to improve performance
 
 - `str` - The translated string.
 
+`<a id="bot.messages.localization.i18n_manager"></a>`
+
+#### i18n\_manager
+
 `<a id="bot.messages.messages"></a>`
 
 # bot.messages.messages
+
+`<a id="bot.messages.messages.logging"></a>`
+
+## logging
+
+`<a id="bot.messages.messages.UUID"></a>`
+
+## UUID
+
+`<a id="bot.messages.messages.SAddUserResponse"></a>`
+
+## SAddUserResponse
+
+`<a id="bot.messages.messages.SQueueList"></a>`
+
+## SQueueList
+
+`<a id="bot.messages.messages.SRemoveUserResponse"></a>`
+
+## SRemoveUserResponse
+
+`<a id="bot.messages.messages.SUserQueueCrudResponse"></a>`
+
+## SUserQueueCrudResponse
+
+`<a id="bot.messages.messages.getSettings"></a>`
+
+## getSettings
+
+`<a id="bot.messages.messages.i18n_manager"></a>`
+
+## i18n\_manager
+
+`<a id="bot.messages.messages.DEFAULT_MARKUP"></a>`
+
+#### DEFAULT\_MARKUP
+
+`<a id="bot.messages.messages.logger"></a>`
+
+#### logger
 
 `<a id="bot.messages.messages.MessageTextBuilder"></a>`
 
@@ -396,6 +708,66 @@ Constructs a message indicating a queue has been cleared.
 
 # bot.routers.commands
 
+`<a id="bot.routers.commands.getLogger"></a>`
+
+## getLogger
+
+`<a id="bot.routers.commands.Bot"></a>`
+
+## Bot
+
+`<a id="bot.routers.commands.Router"></a>`
+
+## Router
+
+`<a id="bot.routers.commands.Message"></a>`
+
+## Message
+
+`<a id="bot.routers.commands.ChatMemberAdministrator"></a>`
+
+## ChatMemberAdministrator
+
+`<a id="bot.routers.commands.ChatMemberOwner"></a>`
+
+## ChatMemberOwner
+
+`<a id="bot.routers.commands.CommandStart"></a>`
+
+## CommandStart
+
+`<a id="bot.routers.commands.Command"></a>`
+
+## Command
+
+`<a id="bot.routers.commands.MessageTextBuilder"></a>`
+
+## MessageTextBuilder
+
+`<a id="bot.routers.commands.QueueService"></a>`
+
+## QueueService
+
+`<a id="bot.routers.commands.UserService"></a>`
+
+## UserService
+
+`<a id="bot.routers.commands.AllUOW"></a>`
+
+## AllUOW
+
+`<a id="bot.routers.commands.i18n_manager"></a>`
+
+## i18n\_manager
+
+`<a id="bot.routers.commands.router"></a>`
+
+#### router
+
+`<a id="bot.routers.commands.logger"></a>`
+
+#### logger
+
 `<a id="bot.routers.commands.start"></a>`
 
 #### start
@@ -487,13 +859,141 @@ Checks if the user is an admin and clears the queue if they are.
 
 # bot.routers
 
+`<a id="bot.routers.Dispatcher"></a>`
+
+## Dispatcher
+
+`<a id="bot.routers.Router"></a>`
+
+## Router
+
+`<a id="bot.routers.load_common"></a>`
+
+## load\_common
+
+`<a id="bot.routers.routers"></a>`
+
+#### routers
+
+`<a id="bot.routers.register_routers"></a>`
+
+#### register\_routers
+
+```python
+def register_routers(dp: Dispatcher) -> None
+```
+
+`<a id="bot.routers.__all__"></a>`
+
+#### \_\_all\_\_
+
 `<a id="database"></a>`
 
 # database
 
+`<a id="database.new_session"></a>`
+
+## new\_session
+
+`<a id="database.engine"></a>`
+
+## engine
+
+`<a id="database.settings"></a>`
+
+## settings
+
+`<a id="database.Base"></a>`
+
+## Base
+
+`<a id="database.IdMixin"></a>`
+
+## IdMixin
+
+`<a id="database.BaseRepo"></a>`
+
+## BaseRepo
+
 `<a id="database.sqlalchemy.base"></a>`
 
 # database.sqlalchemy.base
+
+`<a id="database.sqlalchemy.base.getLogger"></a>`
+
+## getLogger
+
+`<a id="database.sqlalchemy.base.Logger"></a>`
+
+## Logger
+
+`<a id="database.sqlalchemy.base.Any"></a>`
+
+## Any
+
+`<a id="database.sqlalchemy.base.uuid4"></a>`
+
+## uuid4
+
+`<a id="database.sqlalchemy.base.UUID"></a>`
+
+## UUID
+
+`<a id="database.sqlalchemy.base.JSON"></a>`
+
+## JSON
+
+`<a id="database.sqlalchemy.base.DateTime"></a>`
+
+## DateTime
+
+`<a id="database.sqlalchemy.base.datetime"></a>`
+
+## datetime
+
+`<a id="database.sqlalchemy.base.DeclarativeBase"></a>`
+
+## DeclarativeBase
+
+`<a id="database.sqlalchemy.base.Mapped"></a>`
+
+## Mapped
+
+`<a id="database.sqlalchemy.base.mapped_column"></a>`
+
+## mapped\_column
+
+`<a id="database.sqlalchemy.base.declared_attr"></a>`
+
+## declared\_attr
+
+`<a id="database.sqlalchemy.base.AsyncSession"></a>`
+
+## AsyncSession
+
+`<a id="database.sqlalchemy.base.Result"></a>`
+
+## Result
+
+`<a id="database.sqlalchemy.base.delete"></a>`
+
+## delete
+
+`<a id="database.sqlalchemy.base.insert"></a>`
+
+## insert
+
+`<a id="database.sqlalchemy.base.select"></a>`
+
+## select
+
+`<a id="database.sqlalchemy.base.update"></a>`
+
+## update
+
+`<a id="database.sqlalchemy.base.AbstractRepository"></a>`
+
+## AbstractRepository
 
 `<a id="database.sqlalchemy.base.IdMixin"></a>`
 
@@ -534,6 +1034,14 @@ Abstract base class for SQLAlchemy models, including default type mappings.
 
 - `type_annotation_map` _dict_ - Maps Python types to SQLAlchemy types.
 
+`<a id="database.sqlalchemy.base.Base.__abstract__"></a>`
+
+#### \_\_abstract\_\_
+
+`<a id="database.sqlalchemy.base.Base.type_annotation_map"></a>`
+
+#### type\_annotation\_map
+
 `<a id="database.sqlalchemy.base.SQLAlchemyRepository"></a>`
 
 ## SQLAlchemyRepository Objects
@@ -548,6 +1056,14 @@ Asynchronous repository for performing database operations using SQLAlchemy.
 
 - `model` _type[Base]_ - The SQLAlchemy model class.
 - `logger` _Logger_ - Logger instance for logging SQL operations.
+
+`<a id="database.sqlalchemy.base.SQLAlchemyRepository.model"></a>`
+
+#### model
+
+`<a id="database.sqlalchemy.base.SQLAlchemyRepository.logger"></a>`
+
+#### logger
 
 `<a id="database.sqlalchemy.base.SQLAlchemyRepository.__new__"></a>`
 
@@ -789,21 +1305,121 @@ Deletes an instance from the database.
 
 # database.sqlalchemy.pgsql
 
+`<a id="database.sqlalchemy.pgsql.Settings"></a>`
+
+## Settings
+
+`<a id="database.sqlalchemy.pgsql.create_async_engine"></a>`
+
+## create\_async\_engine
+
+`<a id="database.sqlalchemy.pgsql.settings"></a>`
+
+#### settings
+
+`<a id="database.sqlalchemy.pgsql.pgs_url"></a>`
+
+#### pgs\_url
+
+`<a id="database.sqlalchemy.pgsql.engine"></a>`
+
+#### engine
+
 `<a id="database.sqlalchemy.sqlite"></a>`
 
 # database.sqlalchemy.sqlite
+
+`<a id="database.sqlalchemy.sqlite.create_async_engine"></a>`
+
+## create\_async\_engine
+
+`<a id="database.sqlalchemy.sqlite.asyncio"></a>`
+
+## asyncio
+
+`<a id="database.sqlalchemy.sqlite.Settings"></a>`
+
+## Settings
+
+`<a id="database.sqlalchemy.sqlite.settings"></a>`
+
+#### settings
+
+`<a id="database.sqlalchemy.sqlite.engine"></a>`
+
+#### engine
+
+`<a id="database.sqlalchemy.sqlite.create_tables"></a>`
+
+#### create\_tables
+
+```python
+async def create_tables()
+```
+
+`<a id="database.sqlalchemy.sqlite.delete_tables"></a>`
+
+#### delete\_tables
+
+```python
+async def delete_tables()
+```
 
 `<a id="database.sqlalchemy"></a>`
 
 # database.sqlalchemy
 
+`<a id="database.sqlalchemy.async_sessionmaker"></a>`
+
+## async\_sessionmaker
+
+`<a id="database.sqlalchemy.getSettings"></a>`
+
+## getSettings
+
+`<a id="database.sqlalchemy.new_session"></a>`
+
+#### new\_session
+
 `<a id="loggers"></a>`
 
 # loggers
 
+`<a id="loggers.setup"></a>`
+
+## setup
+
+`<a id="loggers.all"></a>`
+
+#### all
+
 `<a id="loggers.config"></a>`
 
 # loggers.config
+
+`<a id="loggers.config.json"></a>`
+
+## json
+
+`<a id="loggers.config.logging"></a>`
+
+## logging
+
+`<a id="loggers.config.config"></a>`
+
+## config
+
+`<a id="loggers.config.Path"></a>`
+
+## Path
+
+`<a id="loggers.config.FORMATS"></a>`
+
+## FORMATS
+
+`<a id="loggers.config.LOG_CONFIG_FILE"></a>`
+
+#### LOG\_CONFIG\_FILE
 
 `<a id="loggers.config.ColorizedFormatter"></a>`
 
@@ -859,9 +1475,129 @@ Loads the logging configuration and creates necessary directories
 
 # loggers.formats
 
+`<a id="loggers.formats.DEBUG"></a>`
+
+## DEBUG
+
+`<a id="loggers.formats.INFO"></a>`
+
+## INFO
+
+`<a id="loggers.formats.WARNING"></a>`
+
+## WARNING
+
+`<a id="loggers.formats.ERROR"></a>`
+
+## ERROR
+
+`<a id="loggers.formats.CRITICAL"></a>`
+
+## CRITICAL
+
+`<a id="loggers.formats.Fore"></a>`
+
+## Fore
+
+`<a id="loggers.formats.Style"></a>`
+
+## Style
+
+`<a id="loggers.formats.Back"></a>`
+
+## Back
+
+`<a id="loggers.formats.cb"></a>`
+
+#### cb
+
+`<a id="loggers.formats.cg"></a>`
+
+#### cg
+
+`<a id="loggers.formats.cr"></a>`
+
+#### cr
+
+`<a id="loggers.formats.cc"></a>`
+
+#### cc
+
+`<a id="loggers.formats.cy"></a>`
+
+#### cy
+
+`<a id="loggers.formats.cm"></a>`
+
+#### cm
+
+`<a id="loggers.formats.br"></a>`
+
+#### br
+
+`<a id="loggers.formats.c_"></a>`
+
+#### c\_
+
+`<a id="loggers.formats.s_"></a>`
+
+#### s\_
+
+`<a id="loggers.formats.sb"></a>`
+
+#### sb
+
+`<a id="loggers.formats.act"></a>`
+
+#### act
+
+`<a id="loggers.formats.prc"></a>`
+
+#### prc
+
+`<a id="loggers.formats.lvl"></a>`
+
+#### lvl
+
+`<a id="loggers.formats.loc"></a>`
+
+#### loc
+
+`<a id="loggers.formats.msg"></a>`
+
+#### msg
+
+`<a id="loggers.formats.exc"></a>`
+
+#### exc
+
+`<a id="loggers.formats.FORMATS"></a>`
+
+#### FORMATS
+
 `<a id="loggers.handlers"></a>`
 
 # loggers.handlers
+
+`<a id="loggers.handlers.gzip"></a>`
+
+## gzip
+
+`<a id="loggers.handlers.os"></a>`
+
+## os
+
+`<a id="loggers.handlers.shutil"></a>`
+
+## shutil
+
+`<a id="loggers.handlers.glob"></a>`
+
+## glob
+
+`<a id="loggers.handlers.TimedRotatingFileHandler"></a>`
+
+## TimedRotatingFileHandler
 
 `<a id="loggers.handlers.GzipTimedRotatingFileHandler"></a>`
 
@@ -887,9 +1623,53 @@ Compresses the rotated log file using gzip.
 
 # models
 
+`<a id="models.Base"></a>`
+
+## Base
+
+`<a id="models.UserORM"></a>`
+
+## UserORM
+
+`<a id="models.QueueORM"></a>`
+
+## QueueORM
+
 `<a id="models.positions"></a>`
 
 # models.positions
+
+`<a id="models.positions.TYPE_CHECKING"></a>`
+
+## TYPE\_CHECKING
+
+`<a id="models.positions.UUID"></a>`
+
+## UUID
+
+`<a id="models.positions.Base"></a>`
+
+## Base
+
+`<a id="models.positions.ForeignKey"></a>`
+
+## ForeignKey
+
+`<a id="models.positions.Mapped"></a>`
+
+## Mapped
+
+`<a id="models.positions.mapped_column"></a>`
+
+## mapped\_column
+
+`<a id="models.positions.relationship"></a>`
+
+## relationship
+
+`<a id="models.positions.TimestampMixin"></a>`
+
+## TimestampMixin
 
 `<a id="models.positions.PositionORM"></a>`
 
@@ -909,9 +1689,57 @@ SQLAlchemy model representing a position in a queue.
 - `queue` _QueueORM_ - The queue associated with the position.
 - `position` _int | None_ - The position number in the queue, can be None.
 
+`<a id="models.positions.PositionORM.__tablename__"></a>`
+
+#### \_\_tablename\_\_
+
+`<a id="models.positions.PositionORM.user_id"></a>`
+
+#### user\_id
+
+`<a id="models.positions.PositionORM.queue_id"></a>`
+
+#### queue\_id
+
+`<a id="models.positions.PositionORM.user"></a>`
+
+#### user
+
+`<a id="models.positions.PositionORM.queue"></a>`
+
+#### queue
+
+`<a id="models.positions.PositionORM.position"></a>`
+
+#### position
+
 `<a id="models.queues"></a>`
 
 # models.queues
+
+`<a id="models.queues.Base"></a>`
+
+## Base
+
+`<a id="models.queues.Mapped"></a>`
+
+## Mapped
+
+`<a id="models.queues.mapped_column"></a>`
+
+## mapped\_column
+
+`<a id="models.queues.relationship"></a>`
+
+## relationship
+
+`<a id="models.queues.Optional"></a>`
+
+## Optional
+
+`<a id="models.queues.PositionORM"></a>`
+
+## PositionORM
 
 `<a id="models.queues.QueueORM"></a>`
 
@@ -928,9 +1756,49 @@ SQLAlchemy model representing a queue.
 - `chat_id` _int | None_ - The chat ID associated with the queue, can be None.
 - `positions` _list[PositionORM]_ - A list of positions in the queue.
 
+`<a id="models.queues.QueueORM.__tablename__"></a>`
+
+#### \_\_tablename\_\_
+
+`<a id="models.queues.QueueORM.chat_id"></a>`
+
+#### chat\_id
+
+`<a id="models.queues.QueueORM.positions"></a>`
+
+#### positions
+
 `<a id="models.users"></a>`
 
 # models.users
+
+`<a id="models.users.Base"></a>`
+
+## Base
+
+`<a id="models.users.Mapped"></a>`
+
+## Mapped
+
+`<a id="models.users.mapped_column"></a>`
+
+## mapped\_column
+
+`<a id="models.users.relationship"></a>`
+
+## relationship
+
+`<a id="models.users.List"></a>`
+
+## List
+
+`<a id="models.users.Optional"></a>`
+
+## Optional
+
+`<a id="models.users.PositionORM"></a>`
+
+## PositionORM
 
 `<a id="models.users.UserORM"></a>`
 
@@ -952,13 +1820,85 @@ SQLAlchemy model representing a user.
 - `is_bot` _bool_ - Indicates if the user is a bot.
 - `positions` _list[PositionORM]_ - A list of positions associated with the user.
 
+`<a id="models.users.UserORM.__tablename__"></a>`
+
+#### \_\_tablename\_\_
+
+`<a id="models.users.UserORM.username"></a>`
+
+#### username
+
+`<a id="models.users.UserORM.tgid"></a>`
+
+#### tgid
+
+`<a id="models.users.UserORM.first_name"></a>`
+
+#### first\_name
+
+`<a id="models.users.UserORM.last_name"></a>`
+
+#### last\_name
+
+`<a id="models.users.UserORM.language_code"></a>`
+
+#### language\_code
+
+`<a id="models.users.UserORM.is_bot"></a>`
+
+#### is\_bot
+
+`<a id="models.users.UserORM.positions"></a>`
+
+#### positions
+
 `<a id="repositories"></a>`
 
 # repositories
 
+`<a id="repositories.QueueRepo"></a>`
+
+## QueueRepo
+
+`<a id="repositories.UserRepo"></a>`
+
+## UserRepo
+
 `<a id="repositories.queues"></a>`
 
 # repositories.queues
+
+`<a id="repositories.queues.UUID"></a>`
+
+## UUID
+
+`<a id="repositories.queues.delete"></a>`
+
+## delete
+
+`<a id="repositories.queues.select"></a>`
+
+## select
+
+`<a id="repositories.queues.selectinload"></a>`
+
+## selectinload
+
+`<a id="repositories.queues.joinedload"></a>`
+
+## joinedload
+
+`<a id="repositories.queues.BaseRepo"></a>`
+
+## BaseRepo
+
+`<a id="repositories.queues.PositionORM"></a>`
+
+## PositionORM
+
+`<a id="repositories.queues.QueueORM"></a>`
+
+## QueueORM
 
 `<a id="repositories.queues.QueueRepo"></a>`
 
@@ -969,6 +1909,10 @@ class QueueRepo(BaseRepo)
 ```
 
 Repository class for handling queue-related database operations.
+
+`<a id="repositories.queues.QueueRepo.model"></a>`
+
+#### model
 
 `<a id="repositories.queues.QueueRepo.get_by_chat_id"></a>`
 
@@ -1087,6 +2031,34 @@ Clears all positions from a queue.
 
 # repositories.users
 
+`<a id="repositories.users.UUID"></a>`
+
+## UUID
+
+`<a id="repositories.users.select"></a>`
+
+## select
+
+`<a id="repositories.users.selectinload"></a>`
+
+## selectinload
+
+`<a id="repositories.users.BaseRepo"></a>`
+
+## BaseRepo
+
+`<a id="repositories.users.getLogger"></a>`
+
+## getLogger
+
+`<a id="repositories.users.UserORM"></a>`
+
+## UserORM
+
+`<a id="repositories.users.logger"></a>`
+
+#### logger
+
 `<a id="repositories.users.UserRepo"></a>`
 
 ## UserRepo Objects
@@ -1096,6 +2068,10 @@ class UserRepo(BaseRepo)
 ```
 
 Repository for managing UserORM entities.
+
+`<a id="repositories.users.UserRepo.model"></a>`
+
+#### model
 
 `<a id="repositories.users.UserRepo.check_username"></a>`
 
@@ -1159,6 +2135,22 @@ Retrieves a user with their associated positions.
 
 # schemas.queues
 
+`<a id="schemas.queues.UUID"></a>`
+
+## UUID
+
+`<a id="schemas.queues.BaseModel"></a>`
+
+## BaseModel
+
+`<a id="schemas.queues.SUser"></a>`
+
+## SUser
+
+`<a id="schemas.queues.Optional"></a>`
+
+## Optional
+
 `<a id="schemas.queues.SQueueList"></a>`
 
 ## SQueueList Objects
@@ -1177,6 +2169,30 @@ Schema for representing a queue list.
   or None if not available.
 - `is_new` _bool_ - Indicates if the queue is newly created.
 
+`<a id="schemas.queues.SQueueList.id"></a>`
+
+#### id
+
+`<a id="schemas.queues.SQueueList.positions"></a>`
+
+#### positions
+
+`<a id="schemas.queues.SQueueList.is_new"></a>`
+
+#### is\_new
+
+`<a id="schemas.queues.SQueueList.Config"></a>`
+
+## Config Objects
+
+```python
+class Config()
+```
+
+`<a id="schemas.queues.SQueueList.Config.from_attributes"></a>`
+
+#### from\_attributes
+
 `<a id="schemas.queues.SUserQueueCrudResponse"></a>`
 
 ## SUserQueueCrudResponse Objects
@@ -1193,6 +2209,26 @@ Schema for representing a user queue CRUD response.
   or None if not available.
 - `user` _SUser | None_ - The user involved in the operation,
   or None if not available.
+
+`<a id="schemas.queues.SUserQueueCrudResponse.queue_id"></a>`
+
+#### queue\_id
+
+`<a id="schemas.queues.SUserQueueCrudResponse.user"></a>`
+
+#### user
+
+`<a id="schemas.queues.SUserQueueCrudResponse.Config"></a>`
+
+## Config Objects
+
+```python
+class Config()
+```
+
+`<a id="schemas.queues.SUserQueueCrudResponse.Config.from_attributes"></a>`
+
+#### from\_attributes
 
 `<a id="schemas.queues.SAddUserResponse"></a>`
 
@@ -1212,6 +2248,10 @@ to a queue.
 - `user` _SUser | None_ - The user involved in the operation,
   or None if not available.
 - `position` _int_ - The position of the user in the queue.
+
+`<a id="schemas.queues.SAddUserResponse.position"></a>`
+
+#### position
 
 `<a id="schemas.queues.SRemoveUserResponse"></a>`
 
@@ -1235,9 +2275,25 @@ from a queue.
 - `notificate_target` _int | None_ - Telegram ID of the user
   to notify, or None if no notification is needed.
 
+`<a id="schemas.queues.SRemoveUserResponse.is_already"></a>`
+
+#### is\_already
+
+`<a id="schemas.queues.SRemoveUserResponse.notificate_target"></a>`
+
+#### notificate\_target
+
 `<a id="schemas.users"></a>`
 
 # schemas.users
+
+`<a id="schemas.users.UUID"></a>`
+
+## UUID
+
+`<a id="schemas.users.BaseModel"></a>`
+
+## BaseModel
 
 `<a id="schemas.users.SUser"></a>`
 
@@ -1260,6 +2316,50 @@ Schema for representing user information.
 - `username` _str | None_ - The username of the user, if available.
 - `language_code` _str | None_ - The language code of the user, if available.
 
+`<a id="schemas.users.SUser.id"></a>`
+
+#### id
+
+`<a id="schemas.users.SUser.username"></a>`
+
+#### username
+
+`<a id="schemas.users.SUser.tgid"></a>`
+
+#### tgid
+
+`<a id="schemas.users.SUser.is_bot"></a>`
+
+#### is\_bot
+
+`<a id="schemas.users.SUser.first_name"></a>`
+
+#### first\_name
+
+`<a id="schemas.users.SUser.last_name"></a>`
+
+#### last\_name
+
+`<a id="schemas.users.SUser.username"></a>`
+
+#### username
+
+`<a id="schemas.users.SUser.language_code"></a>`
+
+#### language\_code
+
+`<a id="schemas.users.SUser.Config"></a>`
+
+## Config Objects
+
+```python
+class Config()
+```
+
+`<a id="schemas.users.SUser.Config.from_attributes"></a>`
+
+#### from\_attributes
+
 `<a id="services"></a>`
 
 # services
@@ -1267,6 +2367,54 @@ Schema for representing user information.
 `<a id="services.queues"></a>`
 
 # services.queues
+
+`<a id="services.queues.getLogger"></a>`
+
+## getLogger
+
+`<a id="services.queues.UUID"></a>`
+
+## UUID
+
+`<a id="services.queues.PositionORM"></a>`
+
+## PositionORM
+
+`<a id="services.queues.QueueORM"></a>`
+
+## QueueORM
+
+`<a id="services.queues.UserORM"></a>`
+
+## UserORM
+
+`<a id="services.queues.User"></a>`
+
+## User
+
+`<a id="services.queues.SAddUserResponse"></a>`
+
+## SAddUserResponse
+
+`<a id="services.queues.SQueueList"></a>`
+
+## SQueueList
+
+`<a id="services.queues.SRemoveUserResponse"></a>`
+
+## SRemoveUserResponse
+
+`<a id="services.queues.SUser"></a>`
+
+## SUser
+
+`<a id="services.queues.BaseService"></a>`
+
+## BaseService
+
+`<a id="services.queues.logger"></a>`
+
+#### logger
 
 `<a id="services.queues.QueueService"></a>`
 
@@ -1363,6 +2511,34 @@ Clears the queue for a given chat.
 
 # services.users
 
+`<a id="services.users.getLogger"></a>`
+
+## getLogger
+
+`<a id="services.users.UUID"></a>`
+
+## UUID
+
+`<a id="services.users.UserORM"></a>`
+
+## UserORM
+
+`<a id="services.users.SUser"></a>`
+
+## SUser
+
+`<a id="services.users.BaseService"></a>`
+
+## BaseService
+
+`<a id="services.users.User"></a>`
+
+## User
+
+`<a id="services.users.logger"></a>`
+
+#### logger
+
 `<a id="services.users.UserService"></a>`
 
 ## UserService Objects
@@ -1419,6 +2595,14 @@ Updates or creates a user based on the provided aiogram User object.
 
 # utils.abstract.http\_client
 
+`<a id="utils.abstract.http_client.ClientSession"></a>`
+
+## ClientSession
+
+`<a id="utils.abstract.http_client.HttpUrl"></a>`
+
+## HttpUrl
+
 `<a id="utils.abstract.http_client.HTTPClient"></a>`
 
 ## HTTPClient Objects
@@ -1454,6 +2638,18 @@ Initializes the HTTPClient with a base URL and ClientSession.
 `<a id="utils.abstract.repository"></a>`
 
 # utils.abstract.repository
+
+`<a id="utils.abstract.repository.ABC"></a>`
+
+## ABC
+
+`<a id="utils.abstract.repository.abstractmethod"></a>`
+
+## abstractmethod
+
+`<a id="utils.abstract.repository.Any"></a>`
+
+## Any
 
 `<a id="utils.abstract.repository.AbstractRepository"></a>`
 
@@ -1590,6 +2786,10 @@ Merges an entity with existing data.
 
 # utils.abstract.service
 
+`<a id="utils.abstract.service.ABCUnitOfWork"></a>`
+
+## ABCUnitOfWork
+
 `<a id="utils.abstract.service.BaseService"></a>`
 
 ## BaseService Objects
@@ -1624,6 +2824,26 @@ Initializes the BaseService with a Unit of Work.
 
 # utils.abstract.unit\_of\_work
 
+`<a id="utils.abstract.unit_of_work.ABC"></a>`
+
+## ABC
+
+`<a id="utils.abstract.unit_of_work.abstractmethod"></a>`
+
+## abstractmethod
+
+`<a id="utils.abstract.unit_of_work.Type"></a>`
+
+## Type
+
+`<a id="utils.abstract.unit_of_work.QueueRepo"></a>`
+
+## QueueRepo
+
+`<a id="utils.abstract.unit_of_work.UserRepo"></a>`
+
+## UserRepo
+
 `<a id="utils.abstract.unit_of_work.ABCUnitOfWork"></a>`
 
 ## ABCUnitOfWork Objects
@@ -1640,6 +2860,14 @@ Defines the interface for managing repositories and transactions.
 
 - `users` _Type[UserRepo]_ - The repository class for user-related operations.
 - `queues` _Type[QueueRepo]_ - The repository class for queue-related operations.
+
+`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.users"></a>`
+
+#### users
+
+`<a id="utils.abstract.unit_of_work.ABCUnitOfWork.queues"></a>`
+
+#### queues
 
 `<a id="utils.abstract.unit_of_work.ABCUnitOfWork.__init__"></a>`
 
@@ -1724,6 +2952,14 @@ Rolls back the transaction.
 
 # utils.imports
 
+`<a id="utils.imports.pkgutil"></a>`
+
+## pkgutil
+
+`<a id="utils.imports.importlib"></a>`
+
+## importlib
+
 `<a id="utils.imports.load_common"></a>`
 
 #### load\_common
@@ -1783,6 +3019,26 @@ it returns the existing instance.
 
 # utils.mixins.sqlalchemy
 
+`<a id="utils.mixins.sqlalchemy.datetime"></a>`
+
+## datetime
+
+`<a id="utils.mixins.sqlalchemy.func"></a>`
+
+## func
+
+`<a id="utils.mixins.sqlalchemy.declared_attr"></a>`
+
+## declared\_attr
+
+`<a id="utils.mixins.sqlalchemy.Mapped"></a>`
+
+## Mapped
+
+`<a id="utils.mixins.sqlalchemy.mapped_column"></a>`
+
+## mapped\_column
+
 `<a id="utils.mixins.sqlalchemy.TimestampMixin"></a>`
 
 ## TimestampMixin Objects
@@ -1829,6 +3085,30 @@ Column representing the last modification timestamp.
 `<a id="utils.settings"></a>`
 
 # utils.settings
+
+`<a id="utils.settings.lru_cache"></a>`
+
+## lru\_cache
+
+`<a id="utils.settings.BaseSettings"></a>`
+
+## BaseSettings
+
+`<a id="utils.settings.SettingsConfigDict"></a>`
+
+## SettingsConfigDict
+
+`<a id="utils.settings.environ"></a>`
+
+## environ
+
+`<a id="utils.settings.load_dotenv"></a>`
+
+## load\_dotenv
+
+`<a id="utils.settings.ParseMode"></a>`
+
+## ParseMode
 
 `<a id="utils.settings.Settings"></a>`
 
@@ -1878,6 +3158,14 @@ For more information, visit https://core.telegram.org/bots.
 #### BOT\_TG\_WEBHOOK
 
 The HTTPS address of your application (WITHOUT THE REQUEST PATH) that Telegram for webhook will use.
+
+`<a id="utils.settings.Settings.BOT_PARSE_MODE"></a>`
+
+#### BOT\_PARSE\_MODE
+
+`<a id="utils.settings.Settings.model_config"></a>`
+
+#### model\_config
 
 `<a id="utils.settings.getSettings"></a>`
 
