@@ -6,7 +6,7 @@ The `units_of_work` package implements the Unit of Work (UOW) pattern to manage 
 
 ## Package structure
 - [src/](Modules)units_of_work/ - package, contains unit of work classes for managing transactions
-    - [[modules/units_of_work/unit_of_work]] - base unit of work class
+    - [\_unit_of_work](modules/units_of_work/unit_of_work) - base unit of work class
     - [[all]] - unit of work for all repositories operations
     - [[user]] - unit of work for user operations
 
