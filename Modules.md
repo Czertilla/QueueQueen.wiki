@@ -3,49 +3,60 @@
 This page describes the structure of the project, explaining the purpose of key modules, packages, and their contents.
 
 ### src/ Tree
-- [api/](api) - package, contains all for api layer
-	- [routers/](routers) - package, contains api routers
-		- [[webhook]]
-- [app/](app)
-	- [[config]]
-	- [[contextmanager]]
-- [bot/](bot)
-	- [messages/](messages)
-		- locales/
-		- [[localizations]]
-		- [[messages]]
-	- [routers/](routers)
-		- [[commands]]
-- [[database/]]
-	- sqlalchemy/
-		- [[base]]
-		- sqlite
-		- pgsql
-- [logges/](loggers)
-	- [config](modules/loggers/config)
-	- [[handlers]]
-	- formats
-- [models/](models)
-	- [[positions]]
-	- [queues](modules/models/queues)
-	- [users](modules/models/users)
-- [repositories/](repositories)
-	- [queues](modules/repositories/queues)
-	- [users](modules/repositories/users)
-- [schemas/](schemas)
-	- [queues](modules/schemas/queues)
-	- [users](modules/schemas/users)
-- [services/](services)
-	- [queues](modules/services/queues)
-	- [users](modules/services/users)
-- [utils/](utils)
-	- [abstract/](abstract)
-		- [[http_client]]
-		- [[repository]]
-		- [[service]]
-		- [[unit_of_work]]
-	- [mixins/](mixins)
-		- [[singletone]]
-		- [[sqlaichemy]]
-	- [[imports]]
-	- [[settings]]
+
+- [api/](https://chatgpt.com/c/api) - package, contains all for API layer
+    - [routers/](https://chatgpt.com/c/routers) - package, contains API routers
+        - [[webhook]]
+    - [dependencies/](https://chatgpt.com/c/dependencies) - package, contains reusable dependencies for FastAPI
+- [app/](https://chatgpt.com/c/app) - package, contains application-wide configurations and lifecycle management
+    - [[config]] - application settings and environment configurations
+    - [[contextmanager]] - lifespan management for startup and shutdown events
+- [bot/](https://chatgpt.com/c/bot) - package, contains the Telegram bot implementation
+    - [messages/](https://chatgpt.com/c/messages) - package, manages bot messages and localization
+        - locales/ - localization files
+        - [[localizations]] - localization handling
+        - [[messages]] - predefined bot messages
+    - [routers/](https://chatgpt.com/c/routers) - package, contains bot command handlers
+        - [[commands]] - command-based interactions
+    - [[handlers]] - custom bot handlers for various events
+- [[database/]] - package, manages database connections and ORM models
+    - sqlalchemy/ - SQLAlchemy ORM integration
+        - [[base]] - base repository for database operations
+        - sqlite/ - SQLite-specific configurations
+        - pgsql/ - PostgreSQL-specific configurations
+- [loggers/](https://chatgpt.com/c/loggers) - package, manages application logging
+    - [config](https://chatgpt.com/c/modules/loggers/config) - logging configuration file
+    - [[handlers]] - custom log handlers
+    - formats/ - predefined log formats
+- [models/](https://chatgpt.com/c/models) - package, contains ORM models
+    - [[positions]] - model for positions
+    - [queues](https://chatgpt.com/c/modules/models/queues) - queue-related models
+    - [users](https://chatgpt.com/c/modules/models/users) - user-related models
+- [repositories/](https://chatgpt.com/c/repositories) - package, contains database repositories for each model
+    - [queues](https://chatgpt.com/c/modules/repositories/queues) - repository for queue operations
+    - [users](https://chatgpt.com/c/modules/repositories/users) - repository for user operations
+- [schemas/](https://chatgpt.com/c/schemas) - package, contains Pydantic schemas for data validation and transfer
+    - [queues](https://chatgpt.com/c/modules/schemas/queues) - schemas for queue-related data
+    - [users](https://chatgpt.com/c/modules/schemas/users) - schemas for user-related data
+- [services/](https://chatgpt.com/c/services) - package, contains business logic and orchestration
+    - [queues](https://chatgpt.com/c/modules/services/queues) - queue-related services
+    - [users](https://chatgpt.com/c/modules/services/users) - user-related services
+- [units_of_work/](https://chatgpt.com/c/units_of_work) - package, contains unit of work classes for managing transactions
+    - [[base_uow]] - base unit of work class
+    - [[queue_uow]] - unit of work for queue operations
+    - [[user_uow]] - unit of work for user operations
+- [utils/](https://chatgpt.com/c/utils) - package, contains helper functions, mixins, and abstract classes
+    - [abstract/](https://chatgpt.com/c/abstract) - package, contains base abstract classes
+        - [[http_client]] - base HTTP client implementation
+        - [[repository]] - base repository class
+        - [[service]] - base service class
+        - [[unit_of_work]] - base unit of work class
+    - [mixins/](https://chatgpt.com/c/mixins) - package, contains reusable mixins
+        - [[singleton]] - singleton pattern implementation
+        - [[sqlalchemy]] - SQLAlchemy-related mixins
+    - [[imports]] - utility for dynamic imports
+    - [[settings]] - application settings helper
+- [tasks/](https://chatgpt.com/c/tasks) - package, contains asynchronous and background tasks
+    - [[celery_tasks]] - Celery task definitions
+    - [[background_tasks]] - FastAPI background task implementations
+    - [[async_pool]] - parallel execution with asyncio
