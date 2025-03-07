@@ -20,7 +20,7 @@ Dependencies:
 This router should be included in the main FastAPI application
 and exposed as the webhook URL for the Telegram bot.
 
-In this project, this happens automatically using the `load_commons` function
+In this project, this happens automatically using the [[imports#load _common|load_commons]] function
 
 ## Module Contents
 
