@@ -11,4 +11,4 @@ SQLAlchemy model representing a queue.
 **Attributes**:
 
 - `chat_id` _int | None_ - The chat ID associated with the queue, can be None.
-- `positions` _list[[positions#PositionORM Objects|PositionORM]]_ - A list of positions in the queue.
+- `positions` _list[PositionORM](positions#PositionORM Objects)_- A list of positions in the queue.
