@@ -1,12 +1,12 @@
 # Structure
 
-This document describes the structure of the project, explaining the purpose of key modules, packages, and their contents.
+This page describes the structure of the project, explaining the purpose of key modules, packages, and their contents.
 
 ### src/ Tree
 - [api/](api) - package, contains all for api layer
 	- [routers/](routers) - package, contains api routers
 		- [[webhook]]
-- [[app/app/]]
+- [app/](app)
 	- [[config]]
 	- [[contextmanager]]
 - [bot/](bot)
