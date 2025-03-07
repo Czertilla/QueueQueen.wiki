@@ -4,48 +4,48 @@
 
 
 ### src/
-- [[api|api/]] - package, contains all for api layer
-	- [[routers|routers/]] - package, contains api routers
+- [api/](api) - package, contains all for api layer
+	- [routers/](routers) - package, contains api routers
 		- [[webhook]]
 - [[app/app/]]
 	- [[config]]
 	- [[contextmanager]]
-- [[bot|bot/]]
-	- [[messages|messages/]]
+- [bot/](bot)
+	- [messages/](messages)
 		- locales/
 		- [[localizations]]
 		- [[messages]]
-	- [[routers|routers/]]
+	- [routers/](routers)
 		- [[commands]]
 - [[database/]]
 	- sqlalchemy/
 		- [[base]]
 		- sqlite
 		- pgsql
-- [[loggers|logges/]]
-	- [[modules/loggers/config|config]]
+- [logges/](loggers)
+	- [config](modules/loggers/config)
 	- [[handlers]]
 	- formats
-- [[models|models/]]
+- [models/](models)
 	- [[positions]]
-	- [[modules/models/queues|queues]]
-	- [[modules/models/users|users]]
-- [[repositories|repositories/]]
-	- [[modules/repositories/queues|queues]]
-	- [[modules/repositories/users|users]]
-- [[schemas|schemas/]]
-	- [[modules/schemas/queues|queues]]
-	- [[modules/schemas/users|users]]
-- [[services|services/]]
-	- [[modules/services/queues|queues]]
-	- [[modules/services/users|users]]
-- [[utils|utils/]]
-	- [[abstract|abstract/]]
+	- [queues](modules/models/queues)
+	- [users](modules/models/users)
+- [repositories/](repositories)
+	- [queues](modules/repositories/queues)
+	- [users](modules/repositories/users)
+- [schemas/](schemas)
+	- [queues](modules/schemas/queues)
+	- [users](modules/schemas/users)
+- [services/](services)
+	- [queues](modules/services/queues)
+	- [users](modules/services/users)
+- [utils/](utils)
+	- [abstract/](abstract)
 		- [[http_client]]
 		- [[repository]]
 		- [[service]]
 		- [[unit_of_work]]
-	- [[mixins|mixins/]]
+	- [mixins/](mixins)
 		- [[singletone]]
 		- [[sqlaichemy]]
 	- [[imports]]
