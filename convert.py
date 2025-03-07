@@ -22,12 +22,12 @@ def process_file(file_path, conversion_func):
         file.write(converted_text)
 
 def process_all_md_files(directory, conversion_func):
-    # Проходит по всем файлам в директории и обрабатывает .md файлы
-    for filename in os.listdir(directory):
-        if filename.endswith('.md'):
-            file_path = os.path.join(directory, filename)
-            print(f'Обрабатываю файл: {file_path}')
-            process_file(file_path, conversion_func)
+    for root, _, files in os.walk(directory):
+        for filename in files:
+            if filename.endswith('.md'):
+                file_path = os.path.join(root, filename)
+                print(f'Обрабатываю файл: {file_path}')
+                process_file(file_path, conversion_func)
 
 # Выберите, какой тип преобразования использовать
 conversion_choice = input("Введите '1' для преобразования GitHub -> Obsidian или '2' для Obsidian -> GitHub: ")

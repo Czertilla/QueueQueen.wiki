@@ -40,7 +40,7 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]
 Asynchronous context manager for the FastAPI application's lifespan.
 
 This context manager encapsulates the startup and shutdown procedures of the application.
-It executes the [[#startup|startup]] function upon entering the context and the [[#shutdown]] function
+It executes the [startup](#startup) function upon entering the context and the [[#shutdown]] function
 upon exiting.
 
 **Arguments**:

@@ -16,4 +16,4 @@ SQLAlchemy model representing a user.
 - `last_name` _str | None_ - The last name of the user, can be None.
 - `language_code` _str | None_ - The language code of the user, can be None.
 - `is_bot` _bool_ - Indicates if the user is a bot.
-- `positions` _list\[[[positions#PositionORM Objects|PositionORM]]]_ - A list of positions associated with the user.
+- `positions` _list[[PositionORM](positions#PositionORM_Objects)]_ - A list of positions associated with the user.

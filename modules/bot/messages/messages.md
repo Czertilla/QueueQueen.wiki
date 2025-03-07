@@ -22,7 +22,7 @@ Initializes a MessageTextBuilder instance.
 - `lang` _str | None, optional_ - The language for the message.
   Defaults to None (falls back to default).
 - `markup` _str, optional_ - The markup format for messages.
-  Defaults to `DEFAULT_MARKUP`, that defines once, as [[settings#BOT _PARSE _MOD|BOT_PARSE_MODE]].
+  Defaults to `DEFAULT_MARKUP`, that defines once, as [BOT_PARSE_MODE](settings#BOT\_PARSE\_MOD).
 
 ### get\_phrase
 
@@ -79,7 +79,7 @@ Constructs a message listing the queue's participants.
 
 **Arguments**:
 
-- `queue_list` _[[modules/schemas/queues#SQueueList Objects|SQueueList]]_ - The queue list data.
+- `queue_list` _[SQueueList](modules/schemas/queues#SQueueList_Objects)_ - The queue list data.
 
 **Returns**:
 
@@ -95,7 +95,7 @@ Constructs a message for adding a user to the queue.
 
 **Arguments**:
 
-- `response` _[[modules/schemas/queues#SAddUserResponse Objects|SAddUserResponse]]_ - The response containing user addition
+- `response` _[SAddUserResponse](modules/schemas/queues#SAddUserResponse_Objects)_ - The response containing user addition
   details.
 
 **Returns**:
@@ -112,7 +112,7 @@ Constructs a message for removing a user from the queue.
 
 **Arguments**:
 
-- `response` _[[modules/schemas/queues#SRemoveUserResponse|SRemoveUserResponse]]_ - The response containing user removal
+- `response` _[SRemoveUserResponse](modules/schemas/queues#SRemoveUserResponse)_ - The response containing user removal
   details.
 
 **Returns**:
@@ -129,7 +129,7 @@ Constructs a message based on a CRUD operation performed on the queue.
 
 **Arguments**:
 
-- `response` _[[modules/schemas/queues#SUserQueueCrudResponse|SUserQueueCrudResponse]]_ - The response containing queue
+- `response` _[SUserQueueCrudResponse](modules/schemas/queues#SUserQueueCrudResponse)_ - The response containing queue
   operation details.
 
 **Returns**:

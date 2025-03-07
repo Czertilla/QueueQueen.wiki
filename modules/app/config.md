@@ -6,11 +6,11 @@
 class Settings(Settings, SingletonMixin)
 ```
 
-Application settings class, inheriting from [[modules/app/config#Settings Objects|Settings]] and [[singletone#SingletonMixin Objects|SingletonMixin]].
+Application settings class, inheriting from [Settings](modules/app/config#Settings Objects) and [SingletonMixin](singletone#SingletonMixin_Objects).
 
 This class provides application-specific settings, including the application name
 and presets for the FastAPI application. It ensures that only one instance of
-the settings object is created due to the [[singletone#SingletonMixin Objects|SingletonMixin]].
+the settings object is created due to the [SingletonMixin](singletone#SingletonMixin_Objects).
 
 **Attributes**:
 

@@ -12,7 +12,7 @@ Handles localization and caching for translated strings.
 
 - `cache` _aiocache.Cache_ - cache instanse
 - `TTL` _int_ - default Time-to-live for cached translations from settings
-  Defaults to [[settings#TTL _SECONDS|TTL_SECONDS]] from env file
+  Defaults to [TTL_SECONDS](settings#TTL\_SECONDS) from env file
 
 ### \_\_init\_\_
 
