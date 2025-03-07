@@ -42,7 +42,7 @@ This page describes the structure of the project, explaining the purpose of key 
     - [queues](modules/services/queues) - queue-related services
     - [users](modules/services/users) - user-related services
 - [units_of_work/](units_of_work) - package, contains unit of work classes for managing transactions
-    - [[modules/units_of_work/unit_of_work]] - base unit of work class
+    - [\_unit_of_work](modules/units_of_work/unit_of_work) - base unit of work class
     - [[all]] - unit of work for all repositories operations
     - [[user]] - unit of work for user operations
 - [utils/](utils) - package, contains helper functions, mixins, and abstract classes
@@ -50,9 +50,9 @@ This page describes the structure of the project, explaining the purpose of key 
         - [[http_client]] - base HTTP client implementation
         - [[repository]] - base repository class
         - [[service]] - base service class
-        - [[modules/utils/abstract/unit_of_work]] - base unit of work class
+        - [unit_of_work](modules/utils/abstract/unit_of_work) - base unit of work class
     - [mixins/](mixins) - package, contains reusable mixins
-        - [[singleton]] - singleton pattern implementation
+        - [[singletone]] - singleton pattern implementation
         - [[sqlalchemy]] - SQLAlchemy-related mixins
     - [[imports]] - utility for dynamic imports
     - [[settings]] - application settings helper
