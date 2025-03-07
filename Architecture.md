@@ -40,7 +40,7 @@ To ensure data integrity, both incoming requests and outgoing responses are vali
 
 A crucial component of the architecture is the concept of [Units of Work](units_of_work). A Unit of Work encapsulates all the repositories required for a particular business transaction. It provides an asynchronous context manager to handle database transactions, ensuring that operations are executed atomically.
 
-It is considered best practice to create and utilize various UoW classes, each inheriting from the base [UnitOfWork](units_of_work/_unit_of_work#`UnitOfWork`_Objects) class. These classes differ based on the set of initialized repositories they contain, allowing for optimized resource utilization by avoiding unnecessary repository initialization. Detailed implementation guidelines can be found [here](units_of_work).
+It is considered best practice to create and utilize various UoW classes, each inheriting from the base [UnitOfWork](modules/units_of_work/unit_of_work.md#`UnitOfWork`_Objects) class. These classes differ based on the set of initialized repositories they contain, allowing for optimized resource utilization by avoiding unnecessary repository initialization. Detailed implementation guidelines can be found [here](units_of_work).
 
 Services always receive a UoW instance as an argument. Therefore, injecting dependencies into the router endpoints is recommended. Within service methods, repositories are accessed through the UoW, promoting a clear separation of concerns and enhancing testability.
 
