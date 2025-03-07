@@ -22,6 +22,22 @@ Loads settings from environment variables and .env file.
 
 `str`: Name of database used.
 
+### DB_USER
+
+   `str`: Username for connecting to the database (required for PostgreSQL).
+
+### DB_PASS
+
+`str`: Password for the database user (required for PostgreSQL).
+
+### DB_HOST
+
+`str`: Hostname or IP address of the database server (required for PostgreSQL).
+
+DB_PORT: str | None = None
+
+`str`: Port number on which the database server is running (required for PostgreSQL).
+
 ### TTL\_SECONDS
 
 `int`: TTL cache storage time in seconds.
@@ -36,7 +52,22 @@ For more information, visit https://core.telegram.org/bots.
 `url`: The HTTPS address of your application (WITHOUT THE REQUEST PATH) that Telegram for webhook will use.
 
 ### BOT\_PARSE\_MOD
-`str`: Parse mode for bot messages (can be: HTML, MARKDOWN, MARKDOWNV2)
+`str`: Parse mode for bot messages (can be: `HTML`, `MARKDOWN`, `MARKDOWNV2`)
+
+### check_postgres_fields
+
+```python
+def check_postgres_fields(
+	cls, value: str | None, info: ValidationInfo
+) -> str | None:
+```
+
+Ensures that PostgreSQL-related fields are set when DB_DBMS is `postgres`.
+
+**Raises**:
+
+- `ValueError`: If a required PostgreSQL field is missing.
+___
 
 ### getSettings
 
