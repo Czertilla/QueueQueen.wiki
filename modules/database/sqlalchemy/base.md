@@ -1,6 +1,6 @@
 x`# database.sqlalchemy.base
 
-## IdMixin Objects
+## `IdMixin` Objects
 
 ```python
 class IdMixin()
@@ -8,7 +8,7 @@ class IdMixin()
 
 Mixin class that provides a UUID primary key for database models.
 
-### id
+### `id`
 
 ```python
 @declared_attr
@@ -21,7 +21,7 @@ Defines the primary key field as a UUID.
 
 - `Mapped[UUID]` - A mapped column with a UUID primary key.
 
-## Base Objects
+## `Base` Objects
 
 ```python
 class Base(DeclarativeBase, IdMixin)
@@ -33,7 +33,7 @@ Abstract base class for SQLAlchemy models, including default type mappings.  inh
 
 - `type_annotation_map` _dict_ - Maps Python types to SQLAlchemy types.
 
-## SQLAlchemyRepository Objects
+## `SQLAlchemyRepository` Objects
 
 ```python
 class SQLAlchemyRepository(AbstractRepository)
@@ -46,7 +46,7 @@ Asynchronous repository for performing database operations using SQLAlchemy.
 - `model` _type[Base]_ - The SQLAlchemy model class.
 - `logger` _Logger_ - Logger instance for logging SQL operations.
 
-### \_\_new\_\_
+### `__new__`
 
 ```python
 def __new__(cls, *args: Any, **kwargs: Any) -> "SQLAlchemyRepository"
@@ -58,7 +58,7 @@ Creates a new repository instance and initializes the logger.
 
 - `SQLAlchemyRepository` - A new repository instance.
 
-### \_\_init\_\_
+### `__init__`
 
 ```python
 def __init__(session: AsyncSession) -> None
@@ -70,7 +70,7 @@ Initializes the repository with an async SQLAlchemy session.
 
 - `session` _AsyncSession_ - The SQLAlchemy async session instance.
 
-### execute
+### `execute`
 
 ```python
 async def execute(stmt: Any, flush: bool = False) -> Result
@@ -88,7 +88,7 @@ Executes a given SQLAlchemy statement asynchronously.
 
 - `Result` - The execution result.
 
-### flush
+### `flush`
 
 ```python
 async def flush() -> None
@@ -96,7 +96,7 @@ async def flush() -> None
 
 Flushes the current session, synchronizing it with the database.
 
-### get
+### `get`
 
 ```python
 async def get(id: UUID) -> model | None
@@ -112,7 +112,7 @@ Retrieves a model instance by its primary key.
 
   `model` | `None`: The instance if found, otherwise None.
 
-### get\_with\_options
+### `get_with_options`
 
 ```python
 async def get_with_options(id: UUID, options: tuple) -> model | None
@@ -130,7 +130,7 @@ options.
 
   `model` | `None`: The instance if found, otherwise None.
 
-### merge
+### `merge`
 
 ```python
 async def merge(data_orm: model, flush: bool = False) -> None
@@ -144,7 +144,7 @@ Merges an instance into the session.
 - `flush` _bool, optional_ - Whether to flush the session after merging.
   Defaults to False.
 
-### add\_one
+### `add_one`
 
 ```python
 async def add_one(data: dict[str, Any]) -> UUID
@@ -160,7 +160,7 @@ Inserts a new instance into the database and returns its primary key.
 
 - `UUID` - The primary key of the created instance.
 
-### add\_n\_return
+### `add_n_return`
 
 ```python
 async def add_n_return(data: dict[str, Any], options: tuple = ()) -> model
@@ -177,7 +177,7 @@ Inserts a new instance and returns the full model instance.
 
 - `model` - The created instance.
 
-### update
+### `update`
 
 ```python
 async def update(data: dict[str, Any], id: UUID) -> Result
@@ -194,7 +194,7 @@ Updates an existing instance in the database.
 
 - `Result` - The execution result.
 
-### find\_by\_id
+### `find_by_id`
 
 ```python
 async def find_by_id(id: UUID) -> model | None
@@ -210,7 +210,7 @@ Finds an instance by its primary key.
 
   `model` | `None`: The instance if found, otherwise None.
 
-### find\_all
+### `find_all`
 
 ```python
 async def find_all(**filters: Any) -> list[model]
@@ -226,7 +226,7 @@ Finds all instances that match the given filters.
 
 - `list[model]` - A list of matching instances.
 
-### check\_existence
+### `check_existence`
 
 ```python
 async def check_existence(id: UUID) -> bool
@@ -242,7 +242,7 @@ Checks if an instance with the given primary key exists.
 
 - `bool` - True if the instance exists, otherwise False.
 
-### delete
+### `delete`
 
 ```python
 async def delete(id: UUID) -> None

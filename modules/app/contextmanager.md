@@ -1,7 +1,7 @@
 # app.contextmanager
 
 
-### startup
+### `startup`
 
 ```python
 async def startup(app: FastAPI)
@@ -16,7 +16,7 @@ configuring allowed updates, and potentially initializing a cache (commented out
 
 - `app` _FastAPI_ - The FastAPI application instance.
 
-### shutdown
+### `shutdown`
 
 ```python
 async def shutdown(app: FastAPI)
@@ -30,7 +30,7 @@ This function performs cleanup tasks such as deleting the Telegram bot webhook.
 
 - `app` _FastAPI_ - The FastAPI application instance.
 
-### lifespan
+### `lifespan`
 
 ```python
 @asynccontextmanager

@@ -42,9 +42,9 @@ This page describes the structure of the project, explaining the purpose of key 
     - [queues](modules/services/queues) - queue-related services
     - [users](modules/services/users) - user-related services
 - [units_of_work/](units_of_work) - package, contains unit of work classes for managing transactions
-    - [[base_uow]] - base unit of work class
-    - [[queue_uow]] - unit of work for queue operations
-    - [[user_uow]] - unit of work for user operations
+    - [[_units_of_work]] - base unit of work class
+    - [[all]] - unit of work for all repositories operations
+    - [[user]] - unit of work for user operations
 - [utils/](utils) - package, contains helper functions, mixins, and abstract classes
     - [abstract/](abstract) - package, contains base abstract classes
         - [[http_client]] - base HTTP client implementation

@@ -1,6 +1,6 @@
 # app.config
 
-## Settings Objects
+## `Settings` Objects
 
 ```python
 class Settings(Settings, SingletonMixin)

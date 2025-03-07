@@ -24,7 +24,7 @@ In this project, this happens automatically using the [load_commons](imports#loa
 
 ## Module Contents
 
-### router
+### `router`
 
 ```python
 router = APIRouter(prefix="/webhook", tags=["webhook"])
@@ -32,7 +32,7 @@ router = APIRouter(prefix="/webhook", tags=["webhook"])
 
 Defines a FastAPI router for handling Telegram webhook requests.
 
-### webhook
+### `webhook`
 
 ```python
 @router.post("")
