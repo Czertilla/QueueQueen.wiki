@@ -34,7 +34,7 @@ Loads settings from environment variables and .env file.
 
 `str`: Hostname or IP address of the database server (required for PostgreSQL).
 
-DB_PORT: str | None = None
+### `DB_PORT`
 
 `str`: Port number on which the database server is running (required for PostgreSQL).
 
@@ -44,8 +44,7 @@ DB_PORT: str | None = None
 
 ### `BOT_TG_TOKEN`
 
-`str`: Token of the Telegram bot, which is issued by BotFather.
-For more information, visit https://core.telegram.org/bots.
+`str`: Token of the Telegram bot, which is issued by BotFather. For more information, visit https://core.telegram.org/bots.
 
 ### `BOT_TG_WEBHOOK`
 

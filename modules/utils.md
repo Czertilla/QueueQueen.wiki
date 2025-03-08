@@ -48,14 +48,18 @@ Here are some recommendations for determining such a case.:
 Perhaps your utility extends the functionality of a package, for example [`imports`](modules/utils/imports), then you should expand it to `package`.
 
 #### Extension of `module` to `package`
-##### Package Definition
+##### 1. Package Definition
+
 Create a directory with the same name as the expandable module. `package`, unlike `module`, is an entire directory containing modules - files with the `.py` extension and containing `python` code.
 
-##### Creating '__init__`
+##### 2. Creating `__init__`
+
  Although in recent versions of python, the import system does not need the service module __init__ to identify a directory as a package, many libraries and utilities such as pytest or pydoc still need it. Therefore, we recommend that you always create such a module for your packages. In this module, you can import and list using `__all__` the key variables and classes that you imported from the extensible module, as well as define a call to auxiliary assembly functions, such as [`load_common`](utils/imports#`load_common`).
 
-##### Separation of the `module`
+##### 3. Separation of the `module`
+
 Now divide the extensible module into its component parts, for example, into classes or sets of functions, divided by topic or scope, and put them into modules inside your package. After moving all the component parts of the module, it should be deleted to avoid import conflicts.
 
-##### Definition of `__all__`
+##### 4. Definition of `__all__`
+
 Now import all the elements used outside the package from the package modules into the `__init__` package. If your modules are separated according to the principle of different ways of implementing the same interface or using different libraries, create a common `alias` inside `__init__` and set a conditional import for different instances. You can see how it works in the [`database`](modules/database) package. Now create a variable `__all__` and put in it a list of strings - the names of all variables, modules and packages imported from this package.

@@ -19,6 +19,8 @@ Welcome to the project! This document provides guidelines for contributing to th
 
 ## Best Practices References
 
+re are the basic principles of Best Practice for this project. You can see more about Best Practices [here](BestPractices)
+
 ### Services
 
 - Use **asynchronous context managers** to ensure proper resource management.
@@ -104,11 +106,14 @@ Open a Pull Request (PR) and provide a clear description of changes made. Ensure
 
 Maintaining consistent naming conventions is critical for readability and maintainability. Follow these rules:
 
-- **Variables and Functions**: Use `snake_case` for variable and function names (e.g., `process_data`).
-- **Classes**: Use `PascalCase` for class names (e.g., `DataProcessor`).
-- **Constants**: Use `UPPER_SNAKE_CASE` for constants (e.g., `DEFAULT_TIMEOUT`).
+- **Variables and Functions**: Use `snake_case` for variable and function names (e.g., `process_data`). Use infinitives of verbs, that succinctly reflect the essence of the function.
+- **Classes**: Use `PascalCase` for class names (e.g., `DataProcessor`). Use singular nouns, that briefly reflect the essence of the class.
+- **Constants**: Use `UPPER_SNAKE_CASE` for constants (e.g., `DEFAULT_TIMEOUT`). Use leniency from scope to attributes, for example [`BOT_PARSE_MODE`](modules/utils/settings#`BOT_PARSE_MOD`)
 - **Modules and Packages**: Use `lowercase_with_underscores` for module and package names (e.g., `data_loader`).
-- **Database Models**: Follow ORM conventions, using `PascalCase` for model class names and `snake_case` for table names.
+- **Database Models**: Follow ORM conventions, using `PascalCase` with `ORM` suffix (e.g, `UserORM`) for model class names and `snake_case` for table names.
+- **Pydantic Schemas**: Use `PascalCase` with `S` (schema) prefix, like `SUser`
+- **Repositories**: Use `PascalCase` with `Repo` (repository) suffix, like `UserRepo`
+- **Units of Work**: Use `PascalCase` with `UOW` (unit of work) suffix, like `UserUOW`
 - **Environment Variables**: Use `UPPER_SNAKE_CASE` for environment variables (e.g., `DATABASE_URL`).
 
 ## Summary
