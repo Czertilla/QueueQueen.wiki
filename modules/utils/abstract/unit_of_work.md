@@ -1,6 +1,6 @@
 # utils.abstract.unit\_of\_work
 
-## ABCUnitOfWork Objects
+## `ABCUnitOfWork` Objects
 
 ```python
 class ABCUnitOfWork(ABC)
@@ -8,14 +8,14 @@ class ABCUnitOfWork(ABC)
 
 Abstract base class for Unit of Work implementations.
 
-Defines the interface for managing repositories and transactions.
+Defines the interface for managing repositories and transactions. Contains all not initialized repositories for all units of work. If you created new one, just add it as atribute, like other.
 
 **Attributes**:
 
 - `users` _Type[UserRepo]_ - The repository class for user-related operations.
 - `queues` _Type[QueueRepo]_ - The repository class for queue-related operations.
 
-### \_\_init\_\_
+### `__init__`
 
 ```python
 @abstractmethod
@@ -28,7 +28,7 @@ Initializes the Unit of Work.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-### \_\_aenter\_\_
+### `__aenter__`
 
 ```python
 @abstractmethod
@@ -41,7 +41,7 @@ Enters the asynchronous context.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-### \_\_aexit\_\_
+### `__aexit__`
 
 ```python
 @abstractmethod
@@ -58,7 +58,7 @@ Exits the asynchronous context.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-### commit
+### `commit`
 
 ```python
 @abstractmethod
@@ -71,7 +71,7 @@ Commits the transaction.
 
 - `NotImplementedError` - If the method is not implemented in a subclass.
 
-### rollback
+### `rollback`
 
 ```python
 @abstractmethod

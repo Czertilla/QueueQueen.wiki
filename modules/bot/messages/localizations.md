@@ -1,6 +1,6 @@
-# bot.messages.localization
+# `bot.messages.localization`
 
-## Localization Objects
+## `Localization` Objects
 
 ```python
 class Localization()
@@ -12,9 +12,9 @@ Handles localization and caching for translated strings.
 
 - `cache` _aiocache.Cache_ - cache instanse
 - `TTL` _int_ - default Time-to-live for cached translations from settings
-  Defaults to [TTL_SECONDS](settings#TTL\_SECONDS) from env file
+  Defaults to [`TTL_SECONDS`](settings#`TTL_SECONDS`) from env file
 
-### \_\_init\_\_
+### `__init__`
 
 ```python
 def __init__(default_lang: str = "en", ttl: int = TTL) -> None
@@ -29,7 +29,7 @@ Initializes the Localization instance.
 - `ttl` _int, optional_ - Time-to-live for cached translations.
   Defaults to `TTL` attribute.
 
-### \_\_repr\_\_
+### `__repr__`
 
 ```python
 def __repr__() -> str
@@ -41,7 +41,7 @@ Returns a string representation of the Localization instance.
 
 - `str` - A formatted string containing the class name, default language, and TTL.
 
-### get
+### `get`
 
 ```python
 async def get(

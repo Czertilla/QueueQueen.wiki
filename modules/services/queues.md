@@ -1,6 +1,6 @@
 # services.queues
 
-## QueueService Objects
+## `QueueService` Objects
 
 ```python
 class QueueService(BaseService)
@@ -11,7 +11,7 @@ Service class for managing queue-related operations.
 Provides methods for retrieving queue lists, adding users to queues,
 removing users from queues, and clearing queues.
 
-### get\_queue\_list
+### `get_queue_list`
 
 ```python
 async def get_queue_list(chat_id: int, from_admin: bool = False) -> SQueueList
@@ -26,7 +26,7 @@ Retrieves the queue list for a given chat.
 
 **Returns**:
 
-- `SQueueList` - The queue list.
+- [`SQueueList`](schemas/queues#`SQueueList`_Objects) - The queue list.
 
 ### add\_user
 
@@ -43,7 +43,7 @@ Adds a user to the queue.
 
 **Returns**:
 
-- `SAddUserResponse` - The response indicating the result of the
+- [`SAddUserResponse`](schemas/queues#`SAddUserResponse`_Objects) - The response indicating the result of the
   operation.
 
 ### remove\_user
@@ -61,7 +61,7 @@ Removes a user from the queue.
 
 **Returns**:
 
-- `SRemoveUserResponse` - The response indicating the result of the
+- [`SRemoveUserResponse`](schemas/queues#`SRemoveUserResponse`_Objects) - The response indicating the result of the
   operation.
 
 ### clear\_queue

@@ -1,6 +1,6 @@
 # schemas.users
 
-## SUser Objects
+## `SUser` Objects
 
 ```python
 class SUser(BaseModel)

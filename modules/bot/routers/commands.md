@@ -1,6 +1,6 @@
-# bot.routers.commands
+# `bot.routers.commands`
 
-### start
+## `start`
 
 ```python
 @router.message(CommandStart())
@@ -16,7 +16,7 @@ based on the user's permissions.
 
 - `message` _Message_ - The incoming Message object.
 
-### join
+## `join`
 
 ```python
 @router.message(Command("join"))
@@ -31,7 +31,7 @@ Adds the user to the queue and sends a response with the result.
 
 - `message` _Message_ - The incoming Message object.
 
-### quit
+## `quit`
 
 ```python
 @router.message(Command("quit"))
@@ -47,7 +47,7 @@ Removes the user from the queue, notifies the next user in line, and sends a res
 - `message` _Message_ - The incoming Message object.
 - `bot` _Bot_ - The Bot instance.
 
-### check
+## `check`
 
 ```python
 @router.message(Command("check"))
@@ -62,7 +62,7 @@ Retrieves and sends the current queue list.
 
 - `message` _Message_ - The incoming Message object.
 
-### clear
+## `clear`
 
 ```python
 @router.message(Command("clear"))

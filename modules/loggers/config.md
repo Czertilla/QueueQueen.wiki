@@ -1,6 +1,6 @@
-# loggers.config
+# `loggers.config`
 
-## ColorizedFormatter Objects
+## `ColorizedFormatter` Objects
 
 ```python
 class ColorizedFormatter(logging.Formatter)
@@ -8,7 +8,7 @@ class ColorizedFormatter(logging.Formatter)
 
 Formatter for colorized log messages
 
-### format
+### `format`
 
 ```python
 def format(record: logging.LogRecord) -> str
@@ -16,7 +16,7 @@ def format(record: logging.LogRecord) -> str
 
 Formats the log record with color based on the log level
 
-## JSONFormatter Objects
+## `JSONFormatter` Objects
 
 ```python
 class JSONFormatter(logging.Formatter)
@@ -24,7 +24,7 @@ class JSONFormatter(logging.Formatter)
 
 Formatter for JSONL logs
 
-### format
+### `format`
 
 ```python
 def format(record: logging.LogRecord) -> str
@@ -32,7 +32,7 @@ def format(record: logging.LogRecord) -> str
 
 Formats the log record as a JSON string.
 
-### setup
+### `setup`
 
 ```python
 def setup()

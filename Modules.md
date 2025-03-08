@@ -7,23 +7,23 @@ This page describes the structure of the project, explaining the purpose of key 
 - [api/](api) - package, contains all for API layer
     - [routers/](routers) - package, contains API routers
         - [[webhook]]
-    - [dependencies/](dependencies) - package, contains reusable dependencies for FastAPI
+    - [dependencies/](modules/api/dependencies) - package, contains reusable dependencies for [FastAPI](https://fastapi.tiangolo.com/)
 - [app/](app) - package, contains application-wide configurations and lifecycle management
     - [[config]] - application settings and environment configurations
     - [[contextmanager]] - lifespan management for startup and shutdown events
 - [bot/](bot) - package, contains the Telegram bot implementation
-    - [messages/](messages) - package, manages bot messages and localization
+    - [messages/](modules/bot/messages) - package, manages bot messages and localization
         - locales/ - localization files
         - [[localizations]] - localization handling
         - [[messages]] - predefined bot messages
     - [routers/](routers) - package, contains bot command handlers
         - [[commands]] - command-based interactions
     - [[handlers]] - custom bot handlers for various events
-- [[database/]] - package, manages database connections and ORM models
-    - sqlalchemy/ - SQLAlchemy ORM integration
+- [database/](modules/database) - package, manages database connections and ORM models
+    - [sqlalchemy/](modules/database/sqlalchemy) - SQLAlchemy ORM integration
         - [[base]] - base repository for database operations
-        - sqlite/ - SQLite-specific configurations
-        - pgsql/ - PostgreSQL-specific configurations
+        - [sqlite](modules/database/sqlite) - SQLite-specific configurations
+        - [pgsql](modules/sqlalchemy/pgsql) - PostgreSQL-specific configurations
 - [loggers/](loggers) - package, manages application logging
     - [config](modules/loggers/config) - logging configuration file
     - [[handlers]] - custom log handlers
@@ -47,16 +47,15 @@ This page describes the structure of the project, explaining the purpose of key 
     - [[user]] - unit of work for user operations
 - [utils/](utils) - package, contains helper functions, mixins, and abstract classes
     - [abstract/](abstract) - package, contains base abstract classes
+	    - [enum](utils/abstract/enum) - base Enum class with  default implementation
         - [[http_client]] - base HTTP client implementation
         - [[repository]] - base repository class
         - [[service]] - base service class
         - [unit_of_work](modules/utils/abstract/unit_of_work) - base unit of work class
+	- [enums/](utils/enums) - package, contains reusable enums
+		- [settings](utils/enums/settings) - module, contains Enum classes for [`settings`](utils/settings) module
     - [mixins/](mixins) - package, contains reusable mixins
         - [[singletone]] - singleton pattern implementation
         - [[sqlalchemy]] - SQLAlchemy-related mixins
     - [[imports]] - utility for dynamic imports
     - [[settings]] - application settings helper
-- [tasks/](tasks) - package, contains asynchronous and background tasks
-    - [[celery_tasks]] - Celery task definitions
-    - [[background_tasks]] - FastAPI background task implementations
-    - [[async_pool]] - parallel execution with asyncio

@@ -1,6 +1,6 @@
 # utils.mixins.singleton
 
-## SingletonMixin Objects
+## `SingletonMixin` Objects
 
 ```python
 class SingletonMixin(object)
@@ -10,7 +10,7 @@ Mixin class that implements the Singleton pattern.
 
 Ensures that only one instance of the class is created.
 
-### \_\_new\_\_
+### `__new__`
 
 ```python
 def __new__(cls)

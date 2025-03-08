@@ -1,6 +1,6 @@
 # utils.abstract.http\_client
 
-## HTTPClient Objects
+## `HTTPClient` Objects
 
 ```python
 class HTTPClient()
@@ -15,7 +15,7 @@ Encapsulates an aiohttp ClientSession and a base URL for convenient request buil
 - `base_url` _HttpUrl_ - The base URL for the client.
 - `session` _ClientSession_ - The aiohttp ClientSession instance.
 
-### \_\_init\_\_
+### `__init__`
 
 ```python
 def __init__(base_url: HttpUrl, session: ClientSession) -> None

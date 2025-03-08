@@ -1,6 +1,6 @@
 # utils.mixins.sqlalchemy
 
-## TimestampMixin Objects
+## `TimestampMixin` Objects
 
 ```python
 class TimestampMixin()
@@ -10,7 +10,7 @@ Mixin class that adds timestamp columns to SQLAlchemy models.
 
 Provides `created_at` and `edited_at` columns for tracking record creation and modification times.
 
-### created\_at
+### `created_at`
 
 ```python
 @declared_attr
@@ -23,7 +23,7 @@ Column representing the creation timestamp.
 
 - `Mapped[datetime]` - A SQLAlchemy mapped column representing the creation timestamp.
 
-### edited\_at
+### `edited_at`
 
 ```python
 @declared_attr

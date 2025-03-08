@@ -1,6 +1,6 @@
 # utils.abstract.repository
 
-## AbstractRepository Objects
+## `AbstractRepository` Objects
 
 ```python
 class AbstractRepository(ABC)
@@ -10,7 +10,7 @@ Abstract base class for repository implementations.
 
 Defines the interface for common data access operations.
 
-### add\_one
+### `add_one`
 
 ```python
 @abstractmethod
@@ -32,7 +32,7 @@ Adds a single entity to the repository.
 
   The added entity.
 
-### add\_n\_return
+### `add_n_return`
 
 ```python
 @abstractmethod
@@ -54,7 +54,7 @@ Adds multiple entities to the repository and returns the result.
 
   The result of the add operation.
 
-### find\_by\_id
+### `find_by_id`
 
 ```python
 @abstractmethod
@@ -75,7 +75,7 @@ Finds an entity by its ID.
 
   The found entity, or None if not found.
 
-### check\_existence
+### `check_existence`
 
 ```python
 @abstractmethod
@@ -97,7 +97,7 @@ Checks if an entity exists based on given criteria.
 
   True if the entity exists, False otherwise.
 
-### merge
+### `merge`
 
 ```python
 @abstractmethod

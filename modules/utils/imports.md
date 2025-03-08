@@ -1,6 +1,6 @@
 # utils.imports
 
-### load\_common
+## `load_common`
 
 ```python
 def load_common(
@@ -17,7 +17,7 @@ with a specified attribute name.
 
 - `package_name` _str_ - Name of the package (e.g., "bot.routers" or "app.api.v1"), use __name__.
 - `attr_name` _str_ - Name of the attribute in each module (e.g., "router").
-- `expected_type` _T_ - Expected type of the attribute (e.g., aiogram.Router or fastapi.APIRouter).
+- `expected_type` _T_ - Expected type of the attribute (e.g., [`aiogram.Router`](https://docs.aiogram.dev/en/v3.16.0/dispatcher/router.html#router) or [`fastapi.APIRouter`](https://fastapi.tiangolo.com/tutorial/bigger-applications/#import-apirouter)).
 
 **Returns**:
 

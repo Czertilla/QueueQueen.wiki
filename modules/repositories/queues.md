@@ -1,6 +1,6 @@
-# repositories.queues
+# `repositories.queues`
 
-## QueueRepo Objects
+## `QueueRepo` Objects
 
 ```python
 class QueueRepo(BaseRepo)
@@ -8,7 +8,7 @@ class QueueRepo(BaseRepo)
 
 Repository class for handling queue-related database operations.
 
-### get\_by\_chat\_id
+### `get_by_chat_id`
 
 ```python
 async def get_by_chat_id(chat_id: int) -> model | None
@@ -24,7 +24,7 @@ Retrieves a queue by its chat ID.
 
   The queue instance if found, otherwise None.
 
-### get\_with\_positions
+### `get_with_positions`
 
 ```python
 async def get_with_positions(id: UUID) -> model | None
@@ -38,9 +38,9 @@ Retrieves a queue with its positions preloaded.
 
 **Returns**:
 
-  The queue instance with positions if found, otherwise None.
+  The [`QueueORM`](modules/models/queues#`QueueORM`_Objects) instance with positions if found, otherwise None.
 
-### get\_position
+### `get_position`
 
 ```python
 async def get_position(queue_id: UUID, user_id: UUID) -> PositionORM | None
@@ -55,9 +55,9 @@ Retrieves a position in a queue for a specific user.
 
 **Returns**:
 
-  The position instance if found, otherwise None.
+  The [`PositionORM`](modules/models/positions#`PositionORM`_Objects) instance if found, otherwise None.
 
-### add\_position
+### `add_position`
 
 ```python
 async def add_position(queue: model, user_id: UUID) -> int
@@ -75,11 +75,13 @@ Adds a user to the queue if they are not already in it.
   The position of the user in the queue, or -1 if they are
   already in it.
 
-### remove\_position
+### `remove_position`
 
 ```python
-async def remove_position(queue: model,
-                          user_id: UUID) -> tuple[bool, int | None]
+async def remove_position(
+	queue: model,
+    user_id: UUID
+) -> tuple[bool, int | None]
 ```
 
 Removes a user's position from the queue.
@@ -97,7 +99,7 @@ Removes a user's position from the queue.
 - The Telegram ID of the next user in line if applicable,
   otherwise None.
 
-### clear
+### `clear`
 
 ```python
 async def clear(queue_id: UUID) -> None

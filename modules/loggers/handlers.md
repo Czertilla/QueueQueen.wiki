@@ -1,6 +1,6 @@
-# loggers.handlers
+# `loggers.handlers`
 
-## GzipTimedRotatingFileHandler Objects
+## `GzipTimedRotatingFileHandler` Objects
 
 ```python
 class GzipTimedRotatingFileHandler(TimedRotatingFileHandler)
@@ -8,7 +8,7 @@ class GzipTimedRotatingFileHandler(TimedRotatingFileHandler)
 
 Timed rotating file handler with automatic gzip compression.
 
-### doRollover
+### `doRollover`
 
 ```python
 def doRollover()

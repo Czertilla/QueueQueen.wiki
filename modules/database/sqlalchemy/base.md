@@ -1,4 +1,4 @@
-x`# database.sqlalchemy.base
+# `database.sqlalchemy.base`
 
 ## `IdMixin` Objects
 
@@ -43,7 +43,7 @@ Asynchronous repository for performing database operations using SQLAlchemy.
 
 **Attributes**:
 
-- `model` _type[Base]_ - The SQLAlchemy model class.
+- `model` _type\[Base\]_ - The SQLAlchemy model class.
 - `logger` _Logger_ - Logger instance for logging SQL operations.
 
 ### `__new__`

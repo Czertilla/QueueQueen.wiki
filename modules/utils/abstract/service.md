@@ -1,6 +1,6 @@
-# utils.abstract.service
+# `utils.abstract.service`
 
-## BaseService Objects
+## `BaseService` Objects
 
 ```python
 class BaseService()
@@ -12,16 +12,16 @@ Provides a common interface for services that require a Unit of Work.
 
 **Attributes**:
 
-- `uow` _ABCUnitOfWork_ - The Unit of Work instance used by the service.
+- `uow` [_ABCUnitOfWork_](utils/abstract/unit_of_work#`ABCUnitOfWork`_Objects) - The Unit of Work instance used by the service.
 
-### \_\_init\_\_
+### `__init__`
 
 ```python
 def __init__(uow: ABCUnitOfWork) -> None
 ```
 
-Initializes the BaseService with a Unit of Work.
+Initializes the `BaseService` with a Unit of Work.
 
 **Arguments**:
 
-- `uow` _ABCUnitOfWork_ - The Unit of Work instance.
+- `uow` [_ABCUnitOfWork_](utils/abstract/unit_of_work#`ABCUnitOfWork`_Objects) - The Unit of Work instance.

@@ -1,14 +1,14 @@
-# repositories.users
+# `repositories.users`
 
-## UserRepo Objects
+## `UserRepo` Objects
 
 ```python
 class UserRepo(BaseRepo)
 ```
 
-Repository for managing UserORM entities.
+Repository for managing [`UserORM`](modules/models/users#`UserORM`_Objects) entities.
 
-### check\_username
+### `check_username`
 
 ```python
 async def check_username(value: str) -> bool
@@ -24,7 +24,7 @@ Checks if a username exists in the database.
 
   True if the username exists, False otherwise.
 
-### get\_by\_tgid
+### `get_by_tgid`
 
 ```python
 async def get_by_tgid(tgid: int) -> model
@@ -38,9 +38,9 @@ Retrieves a user by their Telegram ID.
 
 **Returns**:
 
-  The UserORM object, or None if not found.
+  The [`UserORM`](modules/models/users#`UserORM`_Objects) object, or None if not found.
 
-### get\_with\_positions
+### `get_with_positions`
 
 ```python
 async def get_with_positions(id: UUID) -> model | None
@@ -54,4 +54,4 @@ Retrieves a user with their associated positions.
 
 **Returns**:
 
-  The UserORM object with positions, or None if not found.
+  The [`UserORM`](modules/models/users#`UserORM`_Objects) object with positions, or None if not found.
