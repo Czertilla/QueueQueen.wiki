@@ -6,9 +6,9 @@
 
 # **Modules**
 - [Overview](Modules)
-    - [Api](modules/api)
+    - [Api](api)
     - [Database](modules/database)
-    - [Repositories](modules/repositories)
+    - [Repositories](repositories)
     - [Services](modules/services)
     - [Utilities](modules/utils)
 
