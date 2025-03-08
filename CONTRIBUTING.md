@@ -68,7 +68,7 @@ git checkout -b feature-<feature-name>
 
 ### 3. Lint and Format Code
 
-Ensure code is formatted and checked before committing. For example with [flake](https://flake8.pycqa.org/en/latest/index.html) and [black]():
+Ensure code is formatted and checked before committing. For example with [flake](https://flake8.pycqa.org/en/latest/index.html) and [black](https://black.readthedocs.io/en/stable/getting_started.html):
 
 ```sh
 # Run linters
@@ -77,7 +77,8 @@ flake8 <your module or package>
 black <your module or package>
 ```
 
-Do not commit `black` changes in not your scope
+Do not commit `black` changes in not your scope.
+
 ### 4. Commit and Push
 
 When creating commits, follow the [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
@@ -90,7 +91,25 @@ git push origin feature-<feature-name>
 
 ### 5. Submit a Pull Request
 
-Open a Pull Request (PR) and provide a clear description of changes made.
+Open a Pull Request (PR) and provide a clear description of changes made. Ensure your PR:
+
+- Has a meaningful title summarizing the change.
+- References any relevant issues or discussions.
+- Includes a concise and clear description of the changes and their purpose.
+- Passes all tests and follows linting rules before submission.
+- Requests reviews from relevant contributors or maintainers.
+- Provides additional context if required, such as screenshots or performance comparisons.
+
+## Naming Conventions
+
+Maintaining consistent naming conventions is critical for readability and maintainability. Follow these rules:
+
+- **Variables and Functions**: Use `snake_case` for variable and function names (e.g., `process_data`).
+- **Classes**: Use `PascalCase` for class names (e.g., `DataProcessor`).
+- **Constants**: Use `UPPER_SNAKE_CASE` for constants (e.g., `DEFAULT_TIMEOUT`).
+- **Modules and Packages**: Use `lowercase_with_underscores` for module and package names (e.g., `data_loader`).
+- **Database Models**: Follow ORM conventions, using `PascalCase` for model class names and `snake_case` for table names.
+- **Environment Variables**: Use `UPPER_SNAKE_CASE` for environment variables (e.g., `DATABASE_URL`).
 
 ## Summary
 
