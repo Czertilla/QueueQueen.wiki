@@ -7,10 +7,14 @@
 # **Modules**
 - [Overview](Modules)
     - [Api](api)
-    - [Database](modules/database)
+    - [app](app)
+    - [bot](bot)
+    - [Database](database)
+    - [models](models)
     - [Repositories](repositories)
-    - [Services](modules/services)
-    - [Utilities](modules/utils)
+    - [Services](services)
+    - [UOW](units_of_work)
+    - [Utilities](utils)
 
 # **Best Practices**
 - [General Best Practices](Best_Practices)
