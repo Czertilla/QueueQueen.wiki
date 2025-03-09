@@ -41,6 +41,22 @@ Returns a string representation of the Localization instance.
 
 - `str` - A formatted string containing the class name, default language, and TTL.
 
+### `hash_kwargs`
+
+```python
+@staticmethod
+def hash_kwargs(kwargs: dict) -> str:
+```
+
+Creates a SHA256 hash from the passed dictionary, previously by sorting keys and processing UUID values.
+
+Arguments**:
+
+- `kwargs` _dict_ -A dictionary with hashing data.
+
+**Returns**:
+	`str`: SHA-256 hash as a string.
+
 ### `get`
 
 ```python
