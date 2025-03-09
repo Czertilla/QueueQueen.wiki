@@ -21,8 +21,8 @@ Retrieves the queue list for a given chat.
 
 **Arguments**:
 
-- `chat_id` - The ID of the chat.
-- `from_admin` - Whether the request is from an admin.
+- `chat_id` *int* - The ID of the chat.
+- `from_admin` *bool* - Whether the request is from an admin.
 
 **Returns**:
 
