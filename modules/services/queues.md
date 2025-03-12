@@ -80,3 +80,21 @@ Clears the queue for a given chat.
 
 - `Optional[UUID]` - The ID of the cleared queue, or None if the queue
   does not exist.
+
+ ```python
+async def check_position(
+	self, 
+	target: str | int, 
+	chat_id: int
+) -> SRemoveUserResponse | None:
+```
+
+   Check position in queue for given chat by target username or position number.
+
+  **Arguments**:
+  
+  - `target` *(str | int)*: Target user's username or position number.
+
+  **Returns**:
+
+- `SRemoveUserResponse`: information about existance queue and user or `None` if some porblems during checking
