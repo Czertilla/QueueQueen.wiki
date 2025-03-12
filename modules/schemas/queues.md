@@ -30,6 +30,8 @@ Schema for representing a user queue CRUD response.
   or None if not available.
 - `user` _SUser | None_ - The user involved in the operation,
   or None if not available.
+- `is_already` _bool_ - Indicates if the user was already
+  (not) in the queue.
 
 ## `SAddUserResponse` Objects
 
@@ -45,6 +47,8 @@ Schema for representing a response to adding a user to a queue.
   or None if not available.
 - `user` _[SUser](schemas/users#`SUser`_Objects) | None_ - The user involved in the operation,
   or None if not available.
+- `is_already` _bool_ - Indicates if the user was already
+  in the queue.
 - `position` _int_ - The position of the user in the queue.
 
 ## `SRemoveUserResponse` Objects
